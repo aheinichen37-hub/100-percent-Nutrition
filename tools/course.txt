@@ -1,0 +1,1522 @@
+@app
+name: 101% Nutrition
+short: 101% Nutrition
+slug: nutr101
+textbook: Human Nutrition: 2020 Edition (University of Hawai'i at Mānoa)
+description: A trivia-style study game for Human Nutrition.
+version: 1.0.0
+figure_label: Figure
+bone_groups: no
+
+# ===================== Chapter 1 =====================
+@unit ch1 | Unit 1 - Basic Concepts in Nutrition
+@deck ch1-nutrients | Nutrients and Food Quality | Name the term. | kind=term
+Nutrients | nutrient | Substances from food the body needs but cannot make for itself.
+Macronutrients | macronutrient | Nutrients needed in large amounts: carbohydrates, lipids and proteins.
+Micronutrients | micronutrient | Vitamins and minerals, needed only in small amounts and giving no calories.
+Kilocalorie | kcal; calorie | Unit of food energy equal to 1,000 small calories; the Calorie on food labels.
+Carbohydrates | carbohydrate; carbs | Macronutrient of carbon, hydrogen and oxygen; grains, fruit and milk are major sources.
+Lipids | lipid; fats | Water-insoluble macronutrients that store energy and form cell membranes.
+Proteins | protein | Macronutrient built from 20 amino acids; the body's "workhorses."
+Water | | Makes up over 60 percent of body weight but yields no calories.
+Glycogen | | Storage form of carbohydrate in humans.
+Starch | | Storage form of carbohydrate in plants.
+Fiber | dietary fiber | Complex carbohydrate human enzymes cannot digest; colon bacteria may break it down.
+Enzymes | enzyme | Proteins that catalyze the body's chemical reactions.
+Coenzymes | coenzyme | Vitamin-derived helpers that let enzymes do their work.
+Pellagra | | Niacin deficiency marked by the "4 D's": diarrhea, dermatitis, dementia, death.
+Nutrient-dense | nutrient dense; nutrient-dense foods | Describes foods with many essential nutrients relative to their calories.
+Empty calories | empty-calorie foods; empty calorie | Foods like sugary sodas that give energy but almost no other nutrients.
+
+@deck ch1-numbers | Energy and Measurement Numbers | Pick the number. | kind=term
+4 | four | Kilocalories per gram of carbohydrate (also of protein).
+9 | nine | Kilocalories per gram of fat.
+13 | thirteen | Number of vitamins humans need.
+16 | sixteen | Number of essential minerals listed in the book.
+6 | six | Number of classes of nutrients.
+20 | twenty | Number of different amino acids used to build proteins.
+60 | sixty | Percent of total body weight that is water (more than).
+28.35 | | Grams in one ounce.
+2.2 | | Pounds in one kilogram.
+5 | five | Milliliters in one teaspoon.
+15 | fifteen | Milliliters in one tablespoon.
+454 | | Grams in one pound.
+
+@deck ch1-units | Units and Vitamins vs Minerals | Name the term. | kind=term
+Micro- | micro | Metric prefix meaning one millionth.
+Milli- | milli; m | Metric prefix meaning one thousandth.
+Kilo- | kilo; k | Metric prefix meaning one thousand times.
+Trace minerals | trace mineral; microminerals | Minerals needed in a few milligrams or less, like iron, zinc and iodine.
+Macrominerals | major minerals; macromineral | Minerals needed in hundreds of milligrams, like calcium and sodium.
+Water-soluble vitamins | water soluble vitamins | Vitamin C and all the B vitamins.
+Fat-soluble vitamins | fat soluble vitamins | Vitamins A, D, E and K.
+Scurvy | | Disease caused by too little vitamin C.
+Rickets | | Bone disease of children caused by too little vitamin D.
+Night blindness | | Trouble seeing in dim light from vitamin A deficiency.
+Minerals | mineral | Solid inorganic nutrients that form crystals.
+
+@deck ch1-choices | Lifestyle and Food Choices | Name the term. | kind=term
+Lacto-ovo vegetarian | lacto ovo vegetarian | Most common vegetarian diet: eats eggs and dairy but no meat.
+Lacto-vegetarian | lacto vegetarian | Vegetarian diet that keeps dairy but drops eggs.
+Ovo-vegetarian | ovo vegetarian | Vegetarian diet that keeps eggs but drops dairy.
+Vegan | | Diet with no dairy, eggs or any animal product or by-product.
+Satiety | | Feeling of fullness that high-fiber and high-protein foods prolong.
+Sleep apnea | | Abnormal breathing during sleep, linked to chronic disease.
+Moderate drinking | drinking in moderation; moderation drinking | No more than one drink a day for women, two for men.
+Advertising | media | Food-choice factor where media persuades people to eat certain foods.
+Social factors | peer pressure; social | Food-choice factor: eating what the people around you eat.
+Economics | cost | Food-choice factor: money and access limit fresh produce in poor areas.
+Geography | | Food-choice factor: Midwesterners get less seafood than coast dwellers.
+Early food experiences | early experiences | Food-choice factor: foods you were or weren't exposed to as a child.
+Emotions | emotion; stress | Food-choice factor: some people overeat under stress, others can't eat.
+
+@deck ch1-healthy | Healthy Diet Principles | Name the principle. | kind=term
+Adequacy | adequate diet; adequate | Diet gives enough of every essential nutrient, fiber and energy.
+Balance | balanced diet; balanced | Not getting one nutrient at the expense of another.
+Calorie control | energy balance | Energy eaten matches energy spent in the day.
+Moderation | | Not eating to extremes, neither too much nor too little.
+Variety | | Eating different foods from within each food group regularly.
+Whole foods | whole food | Fresh, minimally processed "real" foods a healthy diet favors.
+Calcium and iron | iron and calcium | Two minerals that compete: too much of the first blocks absorption of the second.
+
+@deck ch1-science | Scientific Method | Name the term. | kind=term
+Scientific method | | Organized process of observation, hypothesis, testing and conclusion.
+Observation | | First step: noticing that eating seaweed cures goiter.
+Hypothesis | | Testable proposed explanation, like "seaweed contains iodine."
+Experimental test | experiment | Step where the idea is tried, like giving villagers iodine tablets.
+Conclusion | conclusions | Final step, after evidence from many studies agrees.
+Goiter | goitre | Enlarged thyroid gland in the neck from iodine deficiency.
+Iodine | | Element named from the Greek word for violet, found by burning seaweed.
+Iodized salt | iodised salt | Public health fix for goiter started in the US in 1924.
+Evidence-based approach | evidence based approach; evidence-based nutrition | Defining a question, judging the body of evidence, then deciding.
+Dietary Reference Intakes | dri; dris | Nutrient recommendations set by the Food and Nutrition Board.
+Food and Nutrition Board | institute of medicine | Group of the Institute of Medicine that sets the DRIs.
+
+@deck ch1-studies | Studies and Nutrition Assessment | Name the term. | kind=term
+Epidemiological study | epidemiological; epidemiology | Observational study of populations; can't show cause and effect.
+Intervention clinical trial | intervention trial; intervention clinical trials | Study that changes one variable between groups to test cause.
+Randomized clinical trial | rct; randomized controlled trial; randomized clinical trials | Chance assigns the groups and nobody knows who got what; the gold standard.
+Placebo | | Inactive pill given to the comparison group.
+Animal and cellular studies | animal studies; cell studies | Cheaper research on animals or cells that may not apply to whole humans.
+Nutritional assessment | nutrition assessment | Interpreting body, lab, clinical and diet data to judge nourishment.
+Anthropometry | anthropometric | Measuring the human body: height, weight, skinfolds, circumferences.
+Biochemical methods | biochemical; lab methods | Assessment using lab tests, like blood glucose levels.
+Clinical methods | clinical | Assessment that checks skin, eyes, hair and gums for deficiency signs.
+Dietary methods | dietary | Assessment that looks at past or current food intake.
+24-hour recall | 24 hour recall | Recalling everything eaten the previous day to a trained interviewer.
+Food frequency questionnaire | ffq | Checklist of how often foods are eaten per day, week, month.
+Food diary | food journal; food record | Intake written down at the time of eating.
+Observed food consumption | weighed food | Weighing every bite; very accurate but costly.
+Nutrigenomics | nutritional genetics | Field studying how nutrients turn genes on and off.
+Peer-reviewed | peer review; peer reviewed | Checked by other experts before publication; marks a trustworthy source.
+
+# ===================== Chapter 2 =====================
+@unit ch2 | Unit 2 - The Human Body
+@deck ch2-cells | Cells and Body Organization | Name the term. | kind=term
+Functional foods | functional food | Whole or fortified foods with a likely health benefit beyond basic nutrition.
+Probiotics | probiotic | Live "friendly" bacteria that benefit their host.
+Prebiotics | prebiotic | Indigestible soluble fibers that feed helpful gut bacteria.
+Kefir | | Fermented milk drink studied by Metchnikoff for long life.
+Cell | cells | Smallest, most basic form of life.
+Organelles | organelle | Tiny "organs" inside a cell.
+Nucleus | | Organelle that houses the cell's DNA.
+Mitochondria | mitochondrion | Organelles that generate the cell's energy.
+Ribosomes | ribosome | Organelles that make protein.
+Endoplasmic reticulum | er | Cell's packaging and transport network.
+Golgi apparatus | golgi | Organelle that distributes macromolecules.
+Lysosomes | lysosome; peroxisomes | Digestive pouches that break down molecules and invaders.
+Plasma membrane | cell membrane | Boundary that isolates the cell from its surroundings.
+Tissues | tissue | Groups of similar cells working together; four basic types.
+Organ systems | organ system | Two or more organs serving one function; the body has eleven.
+Epithelial tissue | epithelial; epithelium | Tissue type that lines and protects organs.
+Connective tissue | connective | Tissue type that links other tissues together.
+
+@deck ch2-digest | Digestive System | Name the term. | kind=term
+Ingestion | | First step of digestion: taking food into the tract.
+Salivary amylase | amylase | Mouth enzyme that starts breaking down starch.
+Mastication | chewing | Mechanical breakdown by the teeth.
+Bolus | | Slippery ball of chewed food that is swallowed.
+Epiglottis | | Flap that closes over the trachea during swallowing.
+Esophagus | oesophagus | Muscular tube from the pharynx to the stomach.
+Peristalsis | peristaltic contractions | Waves of smooth muscle that push food along the tract.
+Lower esophageal sphincter | les; lower oesophageal sphincter | Ring muscle that opens to let food into the stomach.
+Chyme | | Semiliquid mix of partly digested food and gastric juice.
+Pepsin | | Stomach enzyme that starts protein breakdown.
+Hydrochloric acid | hcl; stomach acid | Strong acid in gastric juice.
+Duodenum | | First segment of the small intestine.
+Jejunum | | Middle segment of the small intestine.
+Ileum | | Last segment of the small intestine.
+Bile | | Liver-made, gallbladder-stored fluid that acts like a detergent on fat.
+Bicarbonate | bicarbonate ions | Pancreatic ions that neutralize acidic chyme.
+Segmentation | | Back-and-forth "sausage link" contractions that mix chyme.
+Villi | villus | Finger-like projections lining the small intestine.
+Microvilli | microvillus | Even smaller projections covering the villi.
+Large intestine | colon | Absorbs remaining water; home to most gut bacteria.
+Feces | faeces; stool | Waste of indigestible food and gut bacteria.
+
+@deck ch2-transport | Absorption and Blood | Name the term. | kind=term
+Portal vein | hepatic portal vein | Vessel carrying water-soluble nutrients from the gut straight to the liver.
+Lymphatic system | lymphatic vessels; lymph | One-way vessels that carry absorbed fats before they reach blood.
+Liver | | Only organ that exports nutrients for energy to other tissues.
+Metabolic homeostasis | homeostasis | State where nutrient energy intake equals energy output.
+Adipose tissue | body fat; fat tissue | Stores fat when fed and releases it when energy is needed.
+Plasma | blood plasma | Liquid part of blood, about 95 percent water.
+Albumin | | Plasma protein that keeps fluid balance and carries drugs and hormones.
+Red blood cells | erythrocytes; red blood cell; rbc | Most numerous blood cells; carry oxygen with hemoglobin.
+Hemoglobin | haemoglobin | Iron-containing protein that binds oxygen.
+White blood cells | leukocytes; white blood cell; wbc | Immune cells, about 1 percent of blood volume.
+Platelets | platelet | Cell fragments that plug injured vessels; live about ten days.
+Capillaries | capillary | Tiniest vessels, where nutrients and wastes are exchanged.
+Lipoproteins | lipoprotein | Packages that carry fats through watery blood.
+Urea | | Waste the liver makes from breaking down amino acids.
+Glucagon | | Pancreatic hormone released when blood glucose is low.
+Biomarker | biomarkers | Measurable molecule or trait linked to a disease.
+Hematocrit | haematocrit | Red-blood-cell volume, used to judge anemia risk.
+
+@deck ch2-systems | Nerves, Lungs, Hormones, Kidneys | Name the term. | kind=term
+Neurons | neuron; nerve cells | Cells at the core of the nervous system.
+Neurotransmitters | neurotransmitter | Amino acid-based chemicals nerves use to talk to each other.
+Anthocyanins | anthocyanin | Antioxidants that make blueberries a possible "brain food."
+Alzheimer's disease | alzheimers; alzheimer disease | Greatest cause of age-related cognitive decline.
+Carbon dioxide | co2 | Gas whose buildup mainly drives the urge to breathe.
+Alveoli | alveolus | Grape-like air sacs where gas exchange happens.
+Conducting zone | | Airways (nose to bronchi) that move and clean air but don't exchange gas.
+Diaphragm | | Dome-shaped muscle at the base of the lungs.
+Hormones | hormone | Gland secretions carried by blood to regulate other tissues.
+Insulin | | Hormone that tells cells to take up glucose after a meal.
+Insulin resistance | insulin-resistant; insulin resistant | Cells respond weakly to insulin, so glucose stays high.
+Type 2 diabetes | type ii diabetes | Disease tied to obesity and insulin resistance.
+Erythropoietin | epo | Kidney hormone that stimulates red blood cell production.
+Calcitriol | active vitamin d | Active form of vitamin D, finished by the kidneys.
+Oliguria | | Urine output below about 500 mL a day.
+Anuria | | Almost no urine production.
+Polyuria | | Excess urine, as in uncontrolled diabetes.
+Incontinence | | Loss of control of urination.
+
+@deck ch2-bone | Muscles, Bones and Immunity | Name the term. | kind=term
+Skeletal muscle | skeletal muscles | Over 600 of these move the body voluntarily.
+Ligaments | ligament | Connect bone to bone.
+Tendons | tendon | Connect muscle to bone.
+Cartilage | | Flexible cushion in the joints between bones.
+Axial skeleton | axial | Skull, spine and rib cage: 80 bones.
+Appendicular skeleton | appendicular | Limbs and girdles: 126 bones.
+Hydroxyapatite | | Crystal mineral that makes up most of bone's hard matrix.
+Collagen | | Fibrous protein giving bone flexibility, like rebar in concrete.
+Trabecular bone | spongy bone; cancellous bone; trabecular | Porous lattice-like bone at the ends of long bones.
+Cortical bone | compact bone; cortical | Dense outer bone, about 80 percent of the skeleton.
+Periosteum | | Thin membrane surrounding bone.
+Osteoblasts | osteoblast | Bone-building cells.
+Osteoclasts | osteoclast | Cells that break bone down.
+Osteocytes | osteocyte | Star-shaped, most abundant cells in bone.
+Remodeling | bone remodeling; remodelling | Breaking down and rebuilding bone at the same spot, lifelong.
+Wolff's law | wolffs law; wolff law | Bones build the structure that best resists the forces on them.
+Bone resorption | resorption | Osteoclasts dissolving bone minerals to free calcium.
+Osteoid | | Unmineralized new bone matrix laid down by bone builders.
+Bone mineral density | bmd | Grams of calcified tissue per square centimeter of bone.
+DEXA | dual energy x-ray absorptiometry; dxa | Two-beam X-ray scan, cheapest and most accurate way to measure bone density.
+Kwashiorkor | | Protein-deficiency syndrome that weakens immunity in children.
+Marasmus | | Energy-deficiency wasting syndrome in children.
+
+@deck ch2-bmi | BMI and Body Fat | Name the term. | kind=term
+Overweight | | More weight than normal for height, from water, muscle or fat.
+Obese | obesity | Specifically having excess body fat.
+Body mass index | bmi | Weight in kg divided by height in meters squared.
+Underweight | | BMI category below 18.5.
+Skin-fold test | skinfold test; skin fold test; calipers | Cheapest body-fat test, using calipers.
+Underwater weighing | hydrostatic weighing | Weighing a person in and out of a tank of water.
+Bioelectric impedance analysis | bia; bioelectrical impedance | Body-fat test timing a small current through the body.
+Visceral fat | | Fat in the abdominal cavity; best fat predictor of disease risk.
+Waist circumference | | Tape measure just above the belly button.
+Waist-to-hip ratio | waist to hip ratio; whr | Better predictor of heart attack than BMI.
+Apple-shaped | apple shaped; apple | Body type carrying weight at the waist; higher risk.
+Pear-shaped | pear shaped; pear | Body type carrying weight at the hips; lower risk.
+
+@deck ch2-numbers | Body Numbers | Pick the number. | kind=term
+18.5 | | BMI below which a person is underweight.
+25 | twenty-five | BMI at which overweight starts.
+30 | thirty | BMI at which obesity starts.
+703 | | Factor that converts pounds and inches into BMI.
+40 | forty | Waist size in inches above which men face higher risk.
+35 | thirty-five | Waist size in inches above which women face higher risk.
+0.9 | 0.90 | Waist-to-hip ratio above which men have abdominal obesity.
+0.85 | | Waist-to-hip ratio above which women have abdominal obesity.
+206 | | Bones in the adult skeleton.
+120 | | Days a red blood cell lives.
+200 | | Small intestine surface area in square meters, like a tennis court.
+
+# ===================== Chapter 3 =====================
+@unit ch3 | Unit 3 - Water and Electrolytes
+@deck ch3-fluid | Fluid Balance | Name the term. | kind=term
+Thirst | | Body's signal to drink when the mouth is dry or blood is too salty.
+Electrolytes | electrolyte | Substances that split into charged ions in water.
+Cations | cation | Positively charged ions, like Na+.
+Anions | anion | Negatively charged ions, like Cl-.
+Solutes | solute | All dissolved substances in a fluid, charged or not.
+Intracellular fluid | intracellular | Water compartment inside cells.
+Extracellular fluid | extracellular | Water compartment outside cells.
+Interstitial fluid | interstitial | Fluid in the spaces between cells.
+Osmoregulation | | Control of the body's fluid balance and composition.
+Osmosis | | Water moving across a membrane toward the more concentrated side.
+Osmolality | | Total number of dissolved particles in a fluid.
+Hypotonic solution | hypotonic | Fewer dissolved particles than the cell, so the cell swells.
+Hypertonic solution | hypertonic | More dissolved particles than the cell, so the cell shrinks.
+Isotonic solution | isotonic | Equal particle concentration on both sides of the membrane.
+Selectively permeable membrane | semipermeable membrane | Lets water through but needs transporters for other substances.
+
+@deck ch3-water | Water's Roles | Name the term. | kind=term
+Universal solvent | | Nickname for water because more substances dissolve in it than in any other fluid.
+Transportation vehicle | transport | Water role: carrying nutrients and wastes in blood.
+Medium for chemical reactions | reaction medium | Water role: the setting where enzymes do their work.
+Lubricant | shock absorber | Water role in joint fluid, mucus and eye fluids.
+Temperature regulator | thermoregulation | Water role made possible by its high heat capacity.
+Mucus | | Over 90 percent water; traps pathogens and moves food and waste.
+Amniotic sac | amniotic fluid | Water-filled cushion around a developing embryo.
+Heat capacity | | Water's ability to store a lot of heat.
+Hypothalamus | | Brain area that is the body's thermostat and thirst center.
+Hypothermia | | Body too cold; muscles fail near 28°C.
+Set point | temperature set point | Body's target temperature, 37°C (98.6°F).
+
+@deck ch3-regulation | Regulating Water Balance | Name the term. | kind=term
+Insensible water loss | insensible loss | Water lost without notice, through breath and skin.
+Sensible water loss | sensible loss | Water loss you notice, through urine and feces.
+Metabolic water | | About 300 mL a day that tissues produce themselves.
+Adequate Intake | ai | Type of DRI set for water: 3.7 L men, 2.7 L women.
+Renin | | Kidney enzyme released when blood pressure drops.
+Angiotensin | | Hormone made by renin that rapidly restores blood volume.
+Antidiuretic hormone | adh; vasopressin | Hormone that makes the kidneys keep water.
+Aldosterone | | Adrenal hormone that keeps sodium and excretes potassium.
+Osmoreceptors | osmoreceptor | Hypothalamus sensors for blood sodium concentration.
+Osmotic pressure | | Force that solutes exert, pulling water across a membrane.
+Hydrostatic pressure | | Force of water itself, balancing osmotic pull.
+Concentration gradient | | Difference in solute levels that cells use like water behind a dam.
+Sodium-potassium pump | sodium potassium pump; na-k pump | Pumps 3 Na+ out and 2 K+ in per ATP.
+Glucose symporter | symporter | Transporter that uses the sodium gradient to pull glucose into cells.
+
+@deck ch3-minerals | Sodium, Chloride and Potassium | Name the term. | kind=term
+Sodium | na | Mineral needed for fluid balance, nerve impulses and nutrient absorption.
+Hyponatremia | water intoxication; hyponatraemia | Low blood sodium, often from drinking too much water.
+Tolerable Upper Intake Level | ul; upper level | Highest daily intake unlikely to cause harm; 2,300 mg for sodium.
+Processed foods | processed and prepared foods | Source of most sodium in the American diet.
+Monosodium glutamate | msg | Flavor additive that is 12 percent sodium.
+Salt substitutes | salt substitute | Seasonings that often swap sodium for potassium.
+Chloride | cl | Main anion in extracellular fluid; part of stomach acid.
+Cystic fibrosis | cf | Inherited defect in a chloride transporter; salty skin, sticky lung mucus.
+Bioavailability | | Share of a nutrient that is actually absorbed and used.
+Potassium | k | Most abundant positive ion inside cells.
+Hypokalemia | hypokalaemia | Low blood potassium, often from diuretics.
+Hyperkalemia | hyperkalaemia | High blood potassium, usually from kidney failure; can stop the heart.
+Diuretics | diuretic | Drugs or substances that raise urine output.
+
+@deck ch3-health | Imbalances and Blood Pressure | Name the term. | kind=term
+Dehydration | | Water loss without adequate replacement; signs start at about 2 percent loss.
+Heat stroke | heatstroke | Body above 40°C with dry skin because sweating has failed.
+Heat exhaustion | | Heavy sweating, fast breathing and pulse that can lead to heat stroke.
+Blood pressure | | Force of moving blood against artery walls.
+Systolic pressure | systolic | The higher pressure, during each heartbeat.
+Diastolic pressure | diastolic | The lower pressure, between heartbeats.
+Sphygmomanometer | blood pressure cuff | Device that measures blood pressure.
+Hypertension | high blood pressure | Sustained blood pressure of 130/80 mmHg or higher.
+INTERSALT | intersalt study | Large 32-country study linking sodium intake to blood pressure.
+DASH diet | dash; dietary approaches to stop hypertension | Eating plan rich in fruits, vegetables and low-fat dairy that lowers blood pressure.
+Salt-sensitive | salt sensitivity; salt sensitive | Describes the 10 to 20 percent whose blood pressure rises with salt.
+
+@deck ch3-beverages | Water and Beverages | Name the term. | kind=term
+Safe Drinking Water Act | | 1974 law requiring the EPA to set water-quality standards.
+Environmental Protection Agency | epa | Agency that sets standards for public water systems.
+Chlorination | | Adding chlorine compounds to kill bacteria in drinking water.
+Flocculation | | Adding an agent that makes solid particles clump and settle.
+Giardia lamblia | giardia | Protozoan that resists chlorine and needs filtration.
+Private wells | private well | Water source for 15 percent of Americans, not covered by EPA rules.
+Caffeine | | Xanthine that acts as a natural plant pesticide and a stimulant.
+Adenosine | | Brain chemical whose receptor caffeine blocks.
+Coffee | | Source of 70 percent of daily caffeine.
+Parkinson's disease | parkinsons; parkinson disease | Movement disorder less common in heavy coffee drinkers.
+Sports drinks | sports drink; gatorade | Water, sugar and sodium mix that helps only in intense exercise over an hour.
+Low-fat milk | lowfat milk; skim milk; nonfat milk | Post-exercise drink as good as a sports drink and more nutrient-dense.
+
+@deck ch3-numbers | Water and Electrolyte Numbers | Pick the number. | kind=term
+2300 | 2,300 | Sodium UL for adults, milligrams per day.
+1500 | 1,500 | Sodium AI for adults 19-50, milligrams per day.
+4700 | 4,700 | Potassium AI for adults, milligrams per day.
+3.7 | | Water AI for men, liters per day.
+2.7 | | Water AI for women, liters per day.
+2.5 | | Average total daily water output, liters.
+70 | seventy | Percent water in a newborn's body.
+40 | forty | Percent of table salt that is sodium.
+400 | | Milligrams of caffeine per day counted as a high intake.
+104 | | Body temperature in °F that marks heat stroke.
+
+# ===================== Chapter 4 =====================
+@unit ch4 | Unit 4 - Carbohydrates
+@deck ch4-types | Types of Carbohydrates | Name the term. | kind=term
+Saccharide | saccharides | Greek-derived word for sugar, used for carbohydrate units.
+Monosaccharides | monosaccharide | Single sugar units: glucose, fructose, galactose.
+Disaccharides | disaccharide | Pairs of two sugar units, like sucrose and lactose.
+Polysaccharides | polysaccharide | Long chains of sugar units: starches and fibers.
+Glucose | | Body's most abundant carbohydrate and the brain's main fuel; C6H12O6.
+Fructose | | Sweetest natural sugar, found in fruit and honey.
+Galactose | | Milk-derived sugar the liver quickly turns into glucose.
+Sucrose | table sugar | Glucose plus fructose.
+Lactose | milk sugar | The disaccharide in milk.
+Maltose | | Two glucose units; a breakdown product of starch.
+Amylose | | Straight-chain plant starch, the less abundant one.
+Amylopectin | | Branched plant starch with thousands of glucose units.
+Resistant starch | resistant starches | Starch that survives digestion intact.
+Sugar alcohols | sugar alcohol; polyols | Sorbitol and xylitol: less caloric and don't cause cavities.
+Pentoses | pentose | Five-carbon sugars found in RNA and DNA.
+
+@deck ch4-fiber | Dietary Fiber | Name the term. | kind=term
+Dietary fiber | dietary fibre | Plant polysaccharides humans can't digest but colon bacteria can.
+Soluble fiber | water-soluble fiber; soluble fibre | Fiber type in oats, beans and barley, like pectin and guar gum.
+Insoluble fiber | insoluble fibre | Fiber type like cellulose and lignin, in whole grains and flax.
+Cellulose | | Most abundant plant fiber, forming cell walls.
+Lignin | | Fiber that is not made of carbohydrate units.
+Pectin | | Soluble fiber also used to thicken jam.
+Functional fiber | functional fibre | Fiber extracted or made and added to foods for health.
+Psyllium | psyllium-seed husk; psyllium husk | Functional fiber with an FDA claim for lowering cholesterol.
+Short-chain fatty acids | short chain fatty acids; scfa | Products of bacterial fiber breakdown that feed colon cells.
+Total dietary fiber | total fiber | Dietary fiber plus functional fiber.
+
+@deck ch4-digest | Carb Digestion and Absorption | Name the term. | kind=term
+Salivary amylase | | Mouth enzyme that breaks starch into dextrins and maltose.
+Dextrins | dextrin | Shorter glucose chains made by amylase from starch.
+Pancreatic amylase | | Enzyme in pancreatic juice that resumes starch digestion.
+Disaccharidases | disaccharidase | Collective name for the intestinal brush-border sugar enzymes.
+Sucrase | | Enzyme that splits table sugar.
+Maltase | | Enzyme that splits two linked glucose units.
+Lactase | | Enzyme that splits milk sugar.
+Lactose intolerance | lactose intolerant | Too little lactase, so milk sugar causes gas and cramps.
+Negative feedback | | Control loop like a thermostat that keeps blood glucose in range.
+Glycemic response | glycaemic response | Effect of a carb food on blood glucose.
+Glycemic index | gi; glycaemic index | Ranks foods' blood-glucose rise against glucose or white bread.
+Low-GI foods | low gi; low glycemic | Foods under 55 on the scale, like apples and beans.
+Gastric emptying | | Rate food leaves the stomach; fat and fiber slow it.
+
+@deck ch4-functions | Carb Functions | Name the term. | kind=term
+Energy production | | Carbohydrates' primary role for all cells.
+Cellular respiration | | Controlled "burning" of glucose to capture its energy.
+Glycolysis | | First stage of glucose breakdown, ten steps of splitting.
+Photosynthesis | | Plants using sunlight to build glucose's high-energy bonds.
+Glycogen | | Highly branched glucose storage in liver and muscle.
+Hitting the wall | bonking; bonk | Fatigue when muscle glycogen runs out in long exercise.
+Carbohydrate loading | carb loading; glycogen loading | Eating 60-70 percent carbs days before an event to boost glycogen.
+Protein sparing | sparing protein; protein-sparing | Enough glucose keeps the body from breaking down muscle for fuel.
+Deoxyribose | ribose | Glucose-derived sugar in the backbone of DNA.
+NADPH | | Glucose-made molecule that protects against oxidative stress.
+Ketosis | | Buildup of acidic ketone bodies when glucose is short.
+Ketone bodies | ketones | Alternative fuel cells use during fasting.
+Fat-sparing effect | fat sparing | Rising glucose and insulin stop cells from burning fat.
+
+@deck ch4-health | Carbs, Sugar and Health | Name the term. | kind=term
+Added sugars | added sugar | Sugars put into foods, as opposed to those naturally in whole foods.
+High-fructose corn syrup | hfcs; high fructose corn syrup | Corn-starch sweetener with slightly more fructose than glucose.
+Atkins diet | atkins | Most famous low-carbohydrate diet.
+Whole grains | whole grain | Replacing refined grains with these lowers obesity and diabetes risk.
+Refined grains | refined grain | Processed grains with the fiber-rich parts removed.
+Discretionary calories | | Calories left after meeting all nutrient needs.
+Soft drinks | sugary soft drinks; soda | Major source of added sugar linked to weight gain.
+Recommended Dietary Allowance | rda | DRI type set at 130 g a day for carbohydrate.
+Acceptable Macronutrient Distribution Range | amdr | 45 to 65 percent of calories for carbohydrate.
+Ingredients list | ingredient list | Shows ingredients from most to least by weight.
+Enriched flour | enriched wheat flour | White flour with some vitamins added back.
+Sugar-free | sugar free | Label claim: under 0.5 g sugar per serving.
+High fiber | high in fiber | Label claim: at least 20 percent of the fiber daily value.
+
+@deck ch4-sweet | Sugar Substitutes | Name the sweetener. | kind=term
+Artificial sweeteners | artificial sweetener | Lab-made sugar substitutes that need FDA approval.
+Aspartame | nutrasweet; equal | Made of phenylalanine and aspartic acid; avoided in PKU.
+Saccharin | sweet n low; sweet'n low | Oldest sweetener, wrongly blamed for bladder cancer in rats.
+Sucralose | splenda | Sucrose with three OH groups swapped for chlorine.
+Acesulfame potassium | acesulfame k; ace-k; sunett | Sweetener that passes through the body unchanged.
+Neotame | | Sweetener 7,000 to 13,000 times sweeter than sugar.
+Advantame | | Sweetener 20,000 times sweeter than sugar.
+Stevia | stevioside | Plant-derived sweetener from sugarleaf.
+Cyclamate | cyclamates | Sweetener banned in the US since 1970 but used in Canada.
+Xylitol | | Sugar alcohol about as sweet as table sugar.
+Phenylketonuria | pku | Genetic disorder where phenylalanine can't become tyrosine.
+Acceptable Daily Intake | adi | Maximum mg per kg body weight a day judged safe for an additive.
+Honey | | Sweetener never to be given to infants under 12 months.
+
+@deck ch4-numbers | Carbohydrate Numbers | Pick the number. | kind=term
+130 | | RDA for carbohydrate, grams per day.
+50 | fifty | Grams of carbohydrate per day that prevents ketosis.
+38 | | Fiber AI for men, grams per day.
+25 | twenty-five | Fiber AI for women, grams per day.
+45 | forty-five | Lowest percent of calories from carbs in the AMDR.
+65 | sixty-five | Highest percent of calories from carbs in the AMDR.
+10 | ten | Percent of calories the WHO says added sugar should stay under.
+55 | fifty-five | Glycemic index below which a food counts as low-GI.
+2 | two | Kilocalories per gram from dietary fiber, roughly.
+4000 | 4,000 | Kilocalories stored as body glycogen.
+
+# ===================== Chapter 5 =====================
+@unit ch5 | Unit 5 - Lipids
+@deck ch5-types | Lipid Types and Functions | Name the term. | kind=term
+Triglycerides | triglyceride; triacylglycerols | Over 95 percent of dietary lipids; what we call fats and oils.
+Phospholipids | phospholipid | About 2 percent of dietary lipids; the main stuff of cell membranes.
+Sterols | sterol | Least common lipid type, with multiring structures.
+Cholesterol | | Best-known sterol; makes vitamin D, bile salts and sex hormones.
+Fats | fat | Lipids that are solid at room temperature.
+Oils | oil | Lipids that are liquid at room temperature.
+Adipose tissue | fat tissue | Tissue whose cells expand almost endlessly to store fat.
+Leptin | | Hormone from fat tissue that regulates appetite.
+Visceral fat | | Fat surrounding and protecting organs like the heart and kidneys.
+Subcutaneous fat | | Fat layer under the skin that insulates and pads.
+Phytochemicals | phytochemical | Plant compounds like lycopene that fat helps absorb.
+Lycopene | | Tomato phytochemical better absorbed with olive oil.
+Satiety | | Feeling of fullness that fat promotes by slowing digestion.
+Caloric density | energy density | High energy per gram that makes fatty foods a compact fuel.
+
+@deck ch5-fatty | Fatty Acids | Name the term. | kind=term
+Glycerol | | Syrupy backbone that holds three fatty acids.
+Fatty acids | fatty acid | Carbon chains with an acid group at one end and a methyl group at the other.
+Saturated fatty acid | saturated fat; saturated | Every carbon filled with hydrogen; only single bonds.
+Unsaturated fatty acid | unsaturated fat; unsaturated | Has one or more carbon double bonds.
+Monounsaturated fatty acid | monounsaturated fat; mufa; monounsaturated | Exactly one double bond; olive oil is rich in it.
+Polyunsaturated fatty acid | polyunsaturated fat; pufa; polyunsaturated | Two or more double bonds; soybean oil is rich in it.
+Cis fatty acid | cis | Hydrogens on the same side, bending the chain; the natural form.
+Trans fatty acid | trans fat; trans | Hydrogens on opposite sides; mostly made by processing.
+Tropical oils | palm oil; coconut oil | Plant oils that break the rule by being highly saturated.
+Stearic acid | | 18-carbon saturated fatty acid common in chocolate.
+Oleic acid | | 18-carbon unsaturated fatty acid in olive oil.
+Short chain | short-chain | Chain length that lowers a fatty acid's melting point.
+Ruminant trans fats | natural trans fats | Trans fats from cows, sheep and goats that seem less harmful.
+
+@deck ch5-essential | Essential Fatty Acids and Phospholipids | Name the term. | kind=term
+Essential fatty acids | essential fatty acid; efa | Fatty acids the body can't make and must eat.
+Nonessential fatty acids | nonessential fatty acid | Fatty acids the body can build on its own.
+Omega-3 fatty acids | omega-3; omega 3 | Family whose first double bond is three carbons from the methyl end.
+Omega-6 fatty acids | omega-6; omega 6 | Family that is overabundant in Western diets and promotes inflammation.
+Linolenic acid | alpha-linolenic acid; ala | Parent of the omega-3 family, found in flaxseed oil.
+Linoleic acid | | Parent of the omega-6 family.
+EPA | eicosapentaenoic acid | Omega-3 the body makes from linolenic acid; found in fatty fish.
+DHA | docosahexaenoic acid | Omega-3 important for the fetal brain.
+Arachidonic acid | ara | 20-carbon omega-6 used to make eicosanoids.
+Eicosanoids | eicosanoid | Powerful hormone-like molecules that regulate inflammation.
+Amphiphilic | amphipathic | Having a water-loving end and a water-fearing end.
+Hydrophobic | | Water-fearing; describes the fatty acid tails.
+Lecithin | phosphatidylcholine | Phospholipid emulsifier in egg yolk that holds mayonnaise together.
+Emulsifier | emulsifiers | Substance that keeps oil and water mixed.
+Plant sterols | phytosterols; plant sterol | Plant compounds that block cholesterol absorption.
+
+@deck ch5-digest | Lipid Digestion and Transport | Name the term. | kind=term
+Lingual lipase | | Mouth enzyme that starts fat digestion.
+Gastric lipase | | Stomach enzyme that turns some triglycerides into diglycerides.
+Bile salts | bile | Emulsifier from the liver that breaks fat into tiny droplets.
+Emulsification | | Breaking fat into droplets, raising surface area a thousandfold.
+Pancreatic lipase | | Main enzyme splitting fats into free fatty acids and monoglycerides.
+Micelles | micelle | Bile-salt spheres that ferry fat pieces to the intestinal wall.
+Chylomicrons | chylomicron | Large lipoproteins that carry dietary fat into the lymph.
+Lipoprotein lipase | lipoprotein-lipase | Capillary enzyme that frees fatty acids from lipoproteins.
+Steatorrhea | steatorrhoea | Fatty stools from poor fat absorption.
+VLDL | very low-density lipoprotein; very low density lipoprotein | Liver-made lipoprotein carrying triglycerides out to tissues.
+IDL | intermediate-density lipoprotein | Lipoprotein left after VLDL loses triglycerides.
+LDL | low-density lipoprotein; bad cholesterol | Carries cholesterol from the liver to tissues; high levels raise heart risk.
+HDL | high-density lipoprotein; good cholesterol | Brings cholesterol back to the liver; mostly protein.
+LDL receptors | ldl receptor | Cell-surface sites that grab cholesterol carriers; blocked by saturated fat.
+
+@deck ch5-industry | Fats in Food and Industry | Name the term. | kind=term
+Hydrogenation | | Adding hydrogen to double bonds to make oils more solid.
+Partially hydrogenated oil | partial hydrogenation; partially hydrogenated | Ingredient that signals trans fat in a food.
+Oxidation | rancidity | Oxygen attacking double bonds, making oil rancid.
+Shelf life | | What hydrogenation extends by preventing oxidation.
+Smoking point | smoke point | High in hydrogenated oils, making them good for frying.
+Fat substitutes | fat replacers; fat substitute | Ingredients that mimic fat's feel with fewer calories.
+Trans-fat free | trans fat free; zero trans fat | Label allowed with under 0.5 g trans fat per serving.
+Olive oil | extra virgin olive oil | Monounsaturated oil that may lower LDL while keeping HDL.
+Fatty fish | oily fish | Salmon, mackerel and sardines; eat twice a week for omega-3s.
+Soluble fiber | soluble fibre | Oats, beans and apples nutrient that lowers cholesterol absorption.
+
+@deck ch5-disease | Lipids and Disease | Name the term. | kind=term
+Hyperlipidemia | hyperlipidaemia | High levels of lipids in the blood.
+Atherosclerosis | | Arteries thickening and hardening with plaque.
+Plaque | | Cholesterol-rich buildup that narrows arteries.
+Heart attack | myocardial infarction | Blood flow to part of the heart cut off by a clot.
+Ischemic stroke | ischaemic stroke | Most common stroke: a brain vessel blocked by a clot.
+Congestive heart failure | heart failure | Heart still pumps but can't meet the body's needs.
+Arrhythmia | | Abnormal heart rhythm.
+Tachycardia | | Heart rate above 100 beats per minute.
+Bradycardia | | Heart rate below 60 beats per minute.
+Stenosis | | Heart valves can't open wide enough.
+Mitral valve prolapse | | Valve bulges back into the upper chamber.
+Lipid profile | lipid panel | Fasting blood test of cholesterol, LDL, HDL and triglycerides.
+
+@deck ch5-numbers | Lipid Numbers | Pick the number. | kind=term
+9 | nine | Kilocalories per gram of fat.
+200 | | Total blood cholesterol (mg/dL) to stay under.
+240 | | Total cholesterol (mg/dL) at which risk is high.
+100 | | Ideal LDL level is less than this, mg/dL.
+160 | | LDL level (mg/dL) considered high.
+20 | twenty | Lowest percent of calories from fat in the adult AMDR.
+35 | thirty-five | Highest percent of calories from fat in the adult AMDR.
+10 | ten | Percent of calories saturated fat should stay under.
+1 | one | Percent of calories trans fat should stay under.
+60 | sixty | Percent of the brain that is fat.
+
+# ===================== Chapter 6 =====================
+@unit ch6 | Unit 6 - Protein
+@deck ch6-structure | Amino Acids and Structure | Name the term. | kind=term
+Amino acids | amino acid | Protein's building blocks.
+Nitrogen | n | Element that only protein, of the macronutrients, contains.
+Side chain | r group; r-group | Part that makes each amino acid different.
+Amino group | | Nitrogen-containing group on every amino acid.
+Essential amino acids | essential amino acid; indispensable amino acids | The nine amino acids the body can't make enough of.
+Nonessential amino acids | nonessential amino acid; dispensable amino acids | The eleven amino acids the body can build itself.
+Conditionally essential amino acids | conditionally essential | Normally made by the body but needed from food during illness or growth.
+Polypeptide | polypeptides | Chain of amino acids that folds into a protein.
+Peptide bond | peptide bonds | Bond linking one amino acid to the next.
+Transcription | | Copying DNA's information into RNA.
+Translation | | Ribosome reading RNA to string amino acids in order.
+Primary structure | primary | Protein level: the one-dimensional amino acid sequence.
+Secondary structure | secondary | Protein level: a helix or sheet from local folding.
+Tertiary structure | tertiary | Protein level: the three-dimensional fold from side-chain interactions.
+Quaternary structure | quaternary | Protein level: several peptides joined, as in hemoglobin.
+Titin | | Largest known protein; gives muscle its elasticity.
+Keratin | | Indigestible fibrous protein of skin, hair and nails.
+
+@deck ch6-digest | Denaturation and Digestion | Name the term. | kind=term
+Denaturation | denature; denatured | Unraveling of a protein's fold by heat, acid, salt or agitation.
+Caseins | casein | Milk proteins that coagulate to thicken yogurt.
+Aggregate | network | Tangle that unraveled proteins form while baking.
+Pepsin | | Stomach enzyme that cuts proteins into fragments.
+Trypsin | | Main pancreatic enzyme that breaks proteins into short peptides.
+Chymotrypsin | | Pancreatic enzyme paired with trypsin to digest protein.
+Ammonia | | Toxic nitrogen waste from breaking down amino acids.
+Urea | | Water-soluble nitrogen carrier the liver makes for the kidneys to excrete.
+Protein turnover | | Constant breakdown and rebuilding of body proteins, about 250 g a day.
+Amino acid pool | pool | Supply of free amino acids from food and recycled protein.
+
+@deck ch6-functions | Protein Functions | Name the term. | kind=term
+Collagen | | Rope-like protein, rich in glycine and proline, in bone, tendon and skin.
+Elastin | | Protein fibrils that let skin and vessels spring back.
+Enzymes | enzyme | Proteins that speed specific chemical reactions.
+Catalysis | | Lowering the energy and time a reaction needs.
+Active site | | Spot where a substrate fits an enzyme like a key in a lock.
+Hormones | hormone | Chemical messages from endocrine glands, many made of protein.
+Albumin | | Butterfly-shaped blood protein that holds water in vessels.
+Buffer | buffers | Something that resists sudden pH changes.
+Transport proteins | transport protein | Channels and carriers that move molecules across membranes.
+Antibodies | antibody | Immune proteins that recognize matching antigens.
+Lysozyme | | Saliva enzyme that bursts bacterial walls.
+Fibrin | | Protein that secures platelets in a clot.
+Bradykinin | | Protein that widens blood vessels at an injury.
+Tissue regeneration | regeneration | Replacing old tissue with an exact working copy, not scar.
+Scar tissue | scar | Repair tissue only about 80 percent as functional.
+
+@deck ch6-disease | Protein Deficiency and Excess | Name the term. | kind=term
+Kwashiorkor | | Protein deficiency with edema and a swollen belly; means "rejected one."
+Marasmus | | Severe calorie and protein starvation causing extreme wasting.
+Edema | oedema; swelling | Fluid moving into tissues when blood albumin is low.
+Marasmic kwashiorkor | combined syndrome | Mixed syndrome: wasting plus some edema.
+Infection | infections | Usual final cause of death in undernourished children.
+High-protein diets | high protein diet; high-protein diet | Diets that may restrict other nutrients, says the AHA.
+Red meat | processed meat | Protein source linked to higher colon cancer risk.
+Kidney disease | kidney malfunction | High protein speeds this only in people who already have it.
+
+@deck ch6-quality | Protein Needs and Quality | Name the term. | kind=term
+Nitrogen balance | | Nitrogen intake equals nitrogen used and excreted.
+Negative nitrogen balance | negative balance | Losing more nitrogen than eaten, as in cancer or a low-protein diet.
+Positive nitrogen balance | positive balance | Keeping more nitrogen than excreted, as in growth or pregnancy.
+Complete protein | complete proteins; high-quality protein | Has all nine essential amino acids in needed amounts.
+Incomplete protein | incomplete proteins | Lacks enough of at least one essential amino acid.
+Gelatin | | Only incomplete animal protein, made from collagen.
+Complementary proteins | complementary foods; complementary protein | Pairing foods like beans and rice to cover each other's gaps.
+Lysine | | Amino acid grains lack; tough for vegetarians to get.
+Methionine | | Amino acid legumes are short on.
+PDCAAS | protein digestibility corrected amino acid score | FDA score of protein quality that factors in digestibility.
+Digestibility | | Share of a protein actually broken down; lower for plants.
+Sarcopenia | sarcopenic | Age-related loss of muscle mass.
+Branched-chain amino acids | bcaa; branched chain amino acids | Leucine and relatives sold to build muscle.
+Whey | whey protein | Milk protein with a perfect quality score, used in shakes.
+Quinoa | soy | Plant food that is a complete protein.
+
+@deck ch6-numbers | Protein Numbers | Pick the number. | kind=term
+0.8 | | RDA for adults, grams of protein per kg of body weight.
+56 | | Protein RDA for adult men, grams per day.
+46 | | Protein RDA for adult women, grams per day.
+10 | ten | Lowest percent of calories from protein in the adult AMDR.
+35 | thirty-five | Highest percent of calories from protein in the adult AMDR.
+9 | nine | Number of essential amino acids.
+11 | eleven | Number of nonessential amino acids.
+20 | twenty | Percent of the human body made of protein.
+4 | four | Carbohydrate grams per gram of protein in a recovery snack.
+1.2 | | Lower end of athletes' protein range, g per kg.
+
+# ===================== Chapter 7 =====================
+@unit ch7 | Unit 7 - Alcohol
+@deck ch7-metab | Alcohol Basics and Metabolism | Name the term. | kind=term
+Fermentation | | Process that turns starchy foods like barley into ethanol and CO2.
+Ethanol | ethyl alcohol | The only alcohol consumed in beverages.
+Psychoactive drug | psychoactive | Substance that crosses the blood-brain barrier to alter mood and behavior.
+Okolehao | moonshine | Hawaiian liquor distilled from fermented ti roots.
+Binge drinking | binge | Five or more drinks for men, four for women, in two hours.
+Moderate drinking | moderation; drinking in moderation | Up to one drink a day for women and two for men.
+Blood alcohol concentration | bac | Legal measure of intoxication; limit is 0.08.
+Standard drink | one drink | 12 oz beer, 5 oz wine or 1.5 oz liquor.
+Breathalyzer | breathalyser | Test of exhaled alcohol in the lungs.
+Alcohol dehydrogenase | adh system; alcohol dehydrogenase system | Liver enzyme system handling 80-90 percent of ethanol.
+Acetaldehyde | | Very toxic product of the first step of ethanol breakdown.
+Acetaldehyde dehydrogenase | aldh | Enzyme that turns the toxic intermediate into acetate.
+Acetate | | Nontoxic end product of alcohol breakdown, made into acetyl CoA.
+MEOS | microsomal ethanol oxidizing system | Liver system that ramps up to clear ethanol in heavy drinkers.
+Acetaminophen | tylenol | Painkiller to avoid after drinking because it becomes liver-toxic.
+
+@deck ch7-health | Alcohol and Health | Name the term. | kind=term
+Fatty liver | hepatic steatosis | Fat buildup in liver cells; reversible if drinking stops.
+Alcoholic hepatitis | | Alcohol-induced liver inflammation with jaundice and fever.
+Cirrhosis | | Liver cells die and become scar tissue with regenerative nodules.
+Alcoholic liver disease | ald | Umbrella term for liver problems from heavy drinking.
+Ascites | | Fluid buildup in the abdomen in cirrhosis.
+Regenerative nodules | nodules | Clusters of new liver cells within scar tissue.
+Epinephrine | adrenaline | Hormone alcohol triggers, raising glycogen and fat breakdown.
+Thiamine | thiamin; vitamin b1 | B vitamin commonly lacking in alcoholics.
+Dehydration | | Most common "macronutrient" deficiency in alcoholics.
+Hangover | | Morning-after symptoms mostly caused by dehydration.
+Antidiuretic hormone | adh hormone; vasopressin | Hormone alcohol suppresses, so more water is lost.
+Coronary heart disease | heart disease | Moderate drinking cuts its risk by about 30 percent in older adults.
+Pregnant women | pregnancy | Group for whom any alcohol's risks outweigh benefits.
+
+@deck ch7-numbers | Alcohol Numbers | Pick the number. | kind=term
+0.08 | | Legal BAC limit for intoxication.
+0.02 | | BAC with slight loss of judgment and relaxation.
+0.15 | | BAC with major loss of balance and vomiting.
+5 | five | Hours for a legally intoxicated person to sober up.
+150 | | Kilocalories in a typical beer.
+80 | eighty | Kilocalories in a glass of wine.
+90 | ninety | Percent of alcohol metabolized in the liver (more than).
+1 | one | Standard drinks the liver can clear per hour.
+
+# ===================== Chapter 8 =====================
+@unit ch8 | Unit 8 - Energy
+@deck ch8-basics | Energy and Atoms | Name the term. | kind=term
+Potential energy | | Stored energy, like the chemical bonds in food.
+Kinetic energy | | Energy in motion.
+Thermal energy | heat | Form all released energy eventually ends up as.
+Kilocalorie | kcal | Heat needed to warm 1 kg of water by 1°C.
+Kilojoule | kj | Energy unit most other countries use; 4.18 per kcal.
+ATP | adenosine triphosphate | Molecule that traps energy from glucose to power cell work.
+Photosynthesis | | Plants turning sunlight and CO2 into glucose.
+Protons | proton | Positively charged particles in an atom's nucleus.
+Neutrons | neutron | Uncharged particles in an atom's nucleus.
+Electrons | electron | Negatively charged particles orbiting the nucleus.
+Chemical bond | chemical bonds | Attractive force between atoms that holds potential energy.
+Free radicals | free radical | Atoms or molecules with an unpaired electron; highly reactive.
+Reactive oxygen species | ros | Oxygen-containing free radicals like hydrogen peroxide.
+Superoxide | | Oxygen molecule with one unpaired electron.
+
+@deck ch8-metab | Metabolism | Name the term. | kind=term
+Metabolism | | Sum of all chemical reactions that keep an organism alive.
+Catabolism | catabolic | Metabolic processes that break molecules down and release energy.
+Anabolism | anabolic | Metabolic processes that build bigger molecules and use energy.
+Metabolic pathway | pathway | Series of enzyme steps from substrate to end product.
+Substrate | | Starting material an enzyme acts on.
+Glycolysis | | Splitting glucose into two pyruvate molecules.
+Pyruvate | | Three-carbon end product of glucose splitting.
+Beta-oxidation | β-oxidation; b-oxidation | Breaking fatty acids into two-carbon units.
+Acetyl-CoA | acetyl coa | Two-carbon molecule shared by carb, fat and protein breakdown.
+Citric acid cycle | krebs cycle; tca cycle | Stage 2 of energy release, joining acetyl-CoA to a 4-carbon molecule.
+Electron transport chain | etc | Stage 3: electrons passed along mitochondrial proteins to make ATP.
+NADH | | Electron carrier that, with FADH2, brings high-energy electrons to stage 3.
+Gluconeogenesis | | Building glucose, mostly from amino acids, in the liver.
+Glycogenolysis | | Breaking glycogen down.
+Glycogenesis | | Building glycogen from glucose.
+Lipogenesis | | Building fatty acids and triglycerides.
+Proteolysis | | Breaking proteins into amino acids.
+Adipocytes | adipocyte; fat cells | Fat-storing cells.
+
+@deck ch8-balance | Energy Balance | Name the term. | kind=term
+Obesogenic | obesogenic environment | Environment that promotes overeating, junk food and inactivity.
+Energy balance | | Energy intake equals energy expended.
+Positive energy balance | | Taking in more energy than you use, so weight is gained.
+Negative energy balance | | Taking in less energy than you use, so stores are burned.
+Estimated Energy Requirement | eer | IOM formula for daily kcal to maintain weight.
+Physical activity level | pa; pa value | Factor in the EER from sedentary to high.
+Total energy expenditure | tee | Sum of basal metabolism, digestion and activity.
+Basal metabolism | basal metabolic rate; bmr | Energy for basic functions at rest; 50 to 70 percent of the total.
+Thermic effect of food | tef | Energy used digesting and absorbing food, about 10 percent.
+Physical activity | exercise | Part of energy use you can most control.
+Liver | | Organ that uses the most energy at rest.
+Muscle mass | muscle | Burns more calories than fat even at rest, raising BMR.
+Caloric restriction | dieting | Lowers BMR as the body adapts to save energy.
+
+@deck ch8-intake | Intake and Expenditure Factors | Name the term. | kind=term
+Hypothalamus | | Brain's main control point for hunger and satiety.
+Hunger | | Unpleasant empty sensation that drives eating.
+Satiety | | Sensation of fullness that signals stop eating.
+Leptin | | Fat-tissue hormone signaling energy surplus; obese people resist it.
+Leptin resistance | leptin resistant | Brain responds poorly to the fat hormone, so giving it doesn't help.
+Genetics | genes | Identical twins are twice as likely to have similar weights.
+Portion sizes | portion size | Bagels are now over twice their 1960s size.
+Fast food | | Industry Americans spend over $100 billion a year on.
+Set point | set-point theory; lipostat; fat-stat | Theory that the brain defends a target body fatness.
+Settling point | settling-point theory | Theory that body fat drifts with the food and activity environment.
+Sedentary behavior | sedentary | Sitting or lying awake, using under 1.5 times resting energy.
+Socioeconomic status | income | Inversely related to weight gain.
+Prenatal environment | womb | Mother's nutrition in pregnancy shapes the child's later weight.
+
+@deck ch8-weight | Weight Management | Name the term. | kind=term
+Successful weight loss | | Losing at least 10 percent of weight and keeping it off a year.
+National Weight Control Registry | nwcr | Tracks people who kept off at least 30 pounds.
+Diet and exercise | diet plus exercise; exercise and diet | Combination needed for lasting weight loss.
+Dietary Guidelines for Americans | dietary guidelines | Federal advice to limit added sugar, saturated fat and sodium.
+Physical Activity Guidelines | physical activity guidelines for americans | HHS guidelines for activity for ages six and up.
+Moderate-intensity activity | moderate activity; moderate intensity | You can talk but can't sing.
+Vigorous-intensity activity | vigorous activity; vigorous intensity | You can say only a few words without a breath.
+Muscle-strengthening activities | strength training; muscle strengthening | Recommended two or more days a week.
+Let's Move | lets move | Michelle Obama's 2010 campaign against childhood obesity.
+Small-changes approach | small changes | Walking 2,000 more steps and cutting 100 kcal a day.
+Pedometer | | Step counter that helped prevent weight gain in studies.
+Breakfast | | Meal most successful weight losers eat daily.
+
+@deck ch8-numbers | Energy Numbers | Pick the number. | kind=term
+4.18 | | Kilojoules in one kilocalorie.
+10 | ten | Percent of daily energy used by the thermic effect of food.
+27 | | Percent of resting energy the liver uses.
+19 | | Percent of resting energy the brain uses.
+30 | thirty | Pounds lost and kept off to join the weight registry.
+2000 | 2,000 | Extra daily steps in the small-changes study.
+100 | | Kilocalories cut per day in the small-changes study.
+2300 | 2,300 | Daily sodium limit in milligrams.
+
+# ===================== Chapter 9 =====================
+@unit ch9 | Unit 9 - Vitamins
+@deck ch9-a | Vitamin A | Name the term. | kind=term
+Retinoids | retinoid | Family of similar compounds that make up vitamin A.
+Retinol | preformed vitamin a | Animal-food form of vitamin A.
+Retinal | | Active vitamin A form used in the retina for vision.
+Retinoic acid | | Active vitamin A form that acts like a hormone on genes.
+Carotenoids | carotenoid | Yellow, orange and red plant pigments.
+Beta-carotene | beta carotene; β-carotene | Main carotenoid the body converts to vitamin A.
+Xanthophylls | xanthophyll | Carotenoids that contain oxygen.
+Rhodopsin | | Eye pigment for low-light vision that needs vitamin A.
+Night blindness | night-blindness | Most definitive sign of vitamin A deficiency.
+Xerophthalmia | | Dry eyes from vitamin A deficiency that can lead to blindness.
+Bitot's spots | bitot spots; bitots spots | Foamy patches on the eye from vitamin A deficiency.
+Hypervitaminosis A | vitamin a toxicity | Too much vitamin A from supplements; risk of birth defects.
+Retinol Activity Equivalent | rae | Unit for vitamin A that counts all its forms.
+Liver | beef liver | Richest food source of preformed vitamin A.
+Karat banana | karat | Beta-carotene-rich banana promoted in Pohnpei.
+CARET | caret trial; beta-carotene and retinol efficacy trial | Trial stopped when high-dose vitamin A raised lung cancer in smokers.
+
+@deck ch9-dek | Vitamins D, E and K | Name the term. | kind=term
+Vitamin D | | Fat-soluble vitamin made from cholesterol when skin gets UVB light.
+UVB rays | uvb; sunlight | Source of over 90 percent of most people's vitamin D3.
+Calcitriol | | Active vitamin D that controls calcium absorption.
+Osteomalacia | | Adult version of rickets: soft, low-density bones.
+Hypercalcemia | hypercalcaemia | High blood calcium from vitamin D toxicity.
+Salmon | swordfish | Fatty fish that are top food sources of vitamin D.
+Alpha-tocopherol | alpha tocopherol | Only form of vitamin E that meets human needs.
+Vitamin E | | Antioxidant that protects cell membranes from lipid damage.
+Macular degeneration | amd; age-related macular degeneration | Loss of central vision from damage to the retina's center.
+Cataracts | cataract | Clouding of the eye's lens.
+Sunflower seeds | almonds | Top food sources of vitamin E.
+Vitamin K | | Vitamin needed to make blood-clotting proteins.
+Coagulation | blood clotting; clotting | Process vitamin K's coenzymes make possible.
+Warfarin | | Anticoagulant drug whose action is weakened by extra vitamin K.
+Osteocalcin | | Bone-remodeling protein vitamin K modifies.
+Newborn vitamin K shot | vitamin k injection; vitamin k shot | Routine dose given at birth because a baby's gut lacks bacteria.
+
+@deck ch9-water | Vitamin C, Thiamin and Riboflavin | Name the term. | kind=term
+Coenzymes | coenzyme | Vitamin parts of enzymes.
+Cofactors | cofactor | Mineral parts of enzymes.
+Ascorbic acid | vitamin c | Vitamin that donates electrons easily and builds collagen.
+Scurvy | | Vitamin C deficiency with bleeding gums and painful joints.
+Limeys | limey | Nickname for British sailors who carried citrus to prevent scurvy.
+Gout | | Painful joint disease from high uric acid; vitamin C may lower risk.
+Smokers | smoking | Group whose vitamin C RDA is raised by 35 mg.
+Thiamin | thiamine; vitamin b1; b1 | B vitamin key to glucose metabolism in nerves.
+Beriberi | | Thiamin deficiency common where white rice is the staple.
+Wernicke-Korsakoff syndrome | wernicke korsakoff; wernicke-korsakoff | Thiamin deficiency in alcoholics, with confusion and hallucinations.
+Riboflavin | vitamin b2; b2 | B vitamin in flavoproteins, destroyed by light.
+Ariboflavinosis | | Riboflavin deficiency with cracked lips and light sensitivity.
+Flavoproteins | flavoprotein | Electron-carrying coenzymes built from vitamin B2.
+
+@deck ch9-b | Other B Vitamins and Choline | Name the term. | kind=term
+Niacin | vitamin b3; b3 | B vitamin in NADH that the body can make from tryptophan.
+Tryptophan | | Amino acid that can be converted to niacin.
+Niacin equivalents | ne | Unit counting niacin plus niacin from tryptophan.
+Pantothenic acid | vitamin b5; b5 | Vitamin that forms coenzyme A; name means "from everywhere."
+Coenzyme A | coa | Main carbon carrier in a cell, made from vitamin B5.
+Biotin | vitamin b7; b7 | Vitamin a raw egg-white protein binds tightly.
+Biotinidase | | Enzyme that frees biotin from protein for absorption.
+Pyridoxine | vitamin b6; b6 | Vitamin that moves nitrogen between amino acids.
+Homocysteine | | Blood compound that rises when B6, B12 or folate is low; heart risk.
+Folate | folic acid; vitamin b9 | Vitamin needed to make DNA in rapidly dividing cells.
+Macrocytic anemia | megaloblastic anemia; macrocytic anaemia | Fewer, larger red blood cells from folate or B12 deficiency.
+Neural tube defects | neural-tube defects; spina bifida | Birth defects cut by fortifying grains with folate.
+Dietary folate equivalents | dfe | Unit that adjusts for folic acid's higher absorption.
+Cobalamin | vitamin b12; b12 | Only vitamin that contains a metal, cobalt.
+Intrinsic factor | | Stomach protein needed to absorb vitamin B12.
+Pernicious anemia | pernicious anaemia | B12 anemia from lack of intrinsic factor.
+Choline | | Essential nutrient for a key neurotransmitter, not classed as a vitamin.
+
+@deck ch9-anti | Antioxidants and Phytochemicals | Name the term. | kind=term
+Antioxidants | antioxidant | Molecules that disarm free radicals.
+Oxidative stress | | Free radicals outpacing the body's detox and repair systems.
+Hydrogen peroxide | | Free radical immune cells use to destroy invaders.
+Nitric oxide | | Free radical that widens blood vessels and signals in the brain.
+Glutathione | | Body antioxidant whose levels vitamins A and E help maintain.
+Phytochemicals | phytochemical | Plant chemicals that may benefit health.
+Indoles | indole | Phytochemicals in cruciferous vegetables that may slow tumors.
+Phytoestrogens | phytoestrogen | Plant compounds in soy that mimic estrogen.
+Stanols | stanol | Phytochemicals in grains and nuts that lower cholesterol.
+Saponins | saponin | Bean and lentil compounds that may lower blood lipids.
+Terpenes | terpene | Citrus compounds that may slow cancer cell growth.
+Flavonoids | flavonoid | Compounds in tea, chocolate and wine that may aid immunity.
+Anthocyanidins | anthocyanins | Pigments in red, purple and blue produce.
+Phenolic acids | phenolic acid | Coffee and grain compounds that fight free-radical damage.
+
+@deck ch9-numbers | Vitamin Numbers | Pick the number. | kind=term
+900 | | Vitamin A RDA for men, mcg RAE.
+700 | | Vitamin A RDA for women, mcg RAE.
+15 | fifteen | Vitamin D RDA for adults, micrograms (also the vitamin E RDA in mg).
+90 | ninety | Vitamin C RDA for men, mg (also the vitamin K AI for women in mcg).
+2000 | 2,000 | Vitamin C UL for adults, mg.
+400 | | Folate RDA for adults, mcg DFE.
+600 | | Folate RDA in pregnancy, mcg DFE.
+2.4 | | Vitamin B12 RDA for adults, mcg.
+12 | twelve | Micrograms of beta-carotene that equal 1 mcg retinol.
+50 | fifty | Percent of vitamin C that can be lost in boiling.
+
+# ===================== Chapter 10 =====================
+@unit ch10 | Unit 10 - Major Minerals
+@deck ch10-basics | Mineral Basics and Calcium Control | Name the term. | kind=term
+Major minerals | major mineral; macrominerals | Minerals needed in amounts over 100 mg a day.
+Oxalate | oxalates | Plant compound in spinach and beets that blocks mineral absorption.
+Phytate | phytates | Compound in nuts, seeds and grains that binds minerals.
+Vitamin C | ascorbic acid | Vitamin that boosts iron absorption.
+Calcium | ca | Most abundant mineral in the body, over 99 percent in bone.
+Bone mineralization | mineralization | Depositing calcium phosphate salts onto osteoid.
+Parathyroid hormone | pth | Hormone that raises blood calcium when it falls.
+Calcitonin | | Thyroid hormone that lowers high blood calcium.
+Actin and myosin | actin; myosin | Muscle proteins that need calcium to interact.
+Clotting factors | | Blood proteins calcium helps activate.
+Tannins | tannin | Tea compounds that cut calcium absorption.
+Inulin | | Fiber in jicama and onions that helps calcium uptake.
+Estrogen | oestrogen | Hormone that boosts calcium absorption; falls at menopause.
+
+@deck ch10-calcium | Calcium Needs and Sources | Name the term. | kind=term
+Amenorrhea | amenorrhoea | Absence of a menstrual cycle.
+Female athlete triad | | Amenorrhea, disordered eating and osteoporosis together.
+Postmenopausal women | postmenopausal | Group losing 3 to 5 percent of bone a year early on.
+Adolescent girls | teen girls; teenage girls | Group whose dairy intake drops when bone growth peaks.
+Vegans | vegan | Group whose plant diet has oxalates and no dairy.
+Calcium carbonate | | Cheapest calcium supplement; needs stomach acid.
+Calcium citrate | | Supplement better for people with low stomach acid.
+Lead | | Contaminant in supplements made from oyster shell and dolomite.
+Chelated calcium | chelated | Supplement form shielded from oxalates and phytates.
+Cheese | | Main source of calcium in the American diet.
+Tofu | calcium-set tofu | Plant food high in calcium when made with calcium sulfate.
+Kidney stones | kidney stone | Food calcium protects against these by blocking oxalate.
+Colon cancer | | Cancer whose risk falls with higher calcium intake.
+
+@deck ch10-pms | Phosphorus, Sulfur and Magnesium | Name the term. | kind=term
+Phosphorus | p | Mineral in phosphate groups of ATP, DNA and cell membranes.
+Phosphate | phosphate group | Food additive that prevents clumping and extends shelf life.
+Sulfur | sulphur | Third most abundant mineral, part of methionine and cysteine.
+Methionine and cysteine | methionine; cysteine | The two sulfur-containing amino acids.
+Glutathione peroxidase | | Antioxidant enzyme that contains sulfur.
+Keratin | | Hair protein stabilized by sulfur.
+Osmotic diarrhea | | Effect of drinking water high in inorganic sulfur.
+Magnesium | mg | Mineral needed in every reaction involving ATP.
+Chlorophyll | | Green plant pigment that contains magnesium.
+Leafy green vegetables | leafy greens | Good magnesium source because of their green pigment.
+Hard water | | Drinking water that supplies magnesium.
+Muscle spasms | tremor | Signs of severe magnesium deficiency.
+
+@deck ch10-numbers | Major Mineral Numbers | Pick the number. | kind=term
+1000 | 1,000 | Calcium RDA for most adults, mg per day.
+1300 | 1,300 | Calcium RDA for teens, mg per day.
+1200 | 1,200 | Calcium intake advised for adults over 50, mg per day.
+2500 | 2,500 | Calcium intake not to exceed, mg per day.
+500 | | Most calcium in mg the gut can absorb at one time.
+700 | | Phosphorus RDA for adults, mg per day.
+420 | | Magnesium RDA for men over 30, mg per day.
+320 | | Magnesium RDA for women over 30, mg per day.
+30 | thirty | Percent of calcium absorbed from dairy.
+99 | ninety-nine | Percent of body calcium stored in bone (more than).
+
+# ===================== Chapter 11 =====================
+@unit ch11 | Unit 11 - Trace Minerals
+@deck ch11-iron | Iron | Name the term. | kind=term
+Trace minerals | trace mineral | Minerals needed at 100 mg a day or less.
+Heme | | Complex in hemoglobin with iron at its center.
+Myoglobin | | Iron protein that holds oxygen in muscle.
+Heme iron | | Highly absorbable iron found only in animal foods.
+Nonheme iron | non-heme iron | Only iron form in plant foods, absorbed less well.
+Iron-deficiency anemia | iron deficiency anemia; iron-deficiency anaemia | Fewer, smaller red blood cells with less hemoglobin.
+Iron deficiency | | Most common nutritional deficiency worldwide.
+Hemochromatosis | haemochromatosis | Inherited iron overload in liver, pancreas and heart.
+Iron toxicity | iron overload | As little as 200 mg can kill a child.
+Polyphenols | tannic acid | Tea compounds that impair iron absorption.
+Parasitic worms | worms; parasitic worm infections | Leading worldwide cause of iron loss through gut bleeding.
+Malaria | | Parasitic disease that destroys red blood cells.
+WIC | women, infants, and children | Supplemental food program that helped cut infant anemia.
+Cow's milk | cows milk | Limit to under 24 oz a day for young children to protect iron.
+Iron cookware | iron pots | Being studied as a way to prevent anemia.
+
+@deck ch11-czs | Copper, Zinc and Selenium | Name the term. | kind=term
+Copper | cu | Mineral needed to absorb and move iron.
+Myelin | | Nerve covering whose synthesis needs a copper-dependent enzyme.
+Organ meats | | Richest sources of copper, along with seafood and nuts.
+Zinc | zn | Cofactor for over 200 enzymes; needed for growth.
+Nutritional dwarfism | dwarfism | Stunting found in Middle East teens on high-phytate diets.
+Oysters | oyster | Food with by far the most zinc per serving.
+Selenium | se | Mineral that activates thyroid hormone and fights free radicals.
+Glutathione peroxidases | glutathione peroxidase | Antioxidant enzymes that depend on selenium.
+Thioredoxin reductase | | Free-radical-detoxifying selenium enzyme.
+Brazil nuts | brazil nut | Food with the most selenium per serving.
+Halitosis | bad breath | Sign of chronic selenium excess, with brittle hair and nails.
+Keshan disease | | Selenium-deficiency heart disease.
+
+@deck ch11-other | Iodine, Chromium and the Rest | Name the term. | kind=term
+Iodine | | Mineral needed to make thyroid hormone.
+Thyroid hormone | | Hormone that regulates basal metabolism and growth.
+Hypothyroidism | | Low thyroid hormone: fatigue, cold sensitivity, weight gain.
+Goiter | goitre | Visible neck swelling from chronic iodine deficiency.
+Cretinism | | Severe physical and mental impairment from iodine lack before birth.
+Seaweed | | Food that can be extremely high in iodine.
+Chromium | cr | Mineral that enhances the action of insulin.
+Manganese | mn | Cofactor for bone formation and urea synthesis; excess risk in liver failure.
+Molybdenum | mo | Cofactor for metabolizing sulfur amino acids; rich in legumes.
+Fluoride | | Mineral that blocks tooth decay and builds bone.
+Fluorosis | dental fluorosis | Mottled, discolored teeth from too much fluoride.
+Water fluoridation | fluoridated water | Started in Grand Rapids in 1945; a top public health achievement.
+Remineralization | remineralisation | Rebuilding damaged tooth enamel.
+Soil | | Main factor in how much iodine and selenium a food contains.
+
+@deck ch11-numbers | Trace Mineral Numbers | Pick the number. | kind=term
+18 | eighteen | Iron RDA for women 19-50, mg per day.
+8 | eight | Iron RDA for men, mg per day.
+11 | eleven | Zinc RDA for adult men, mg per day.
+55 | | Selenium RDA for adults, mcg per day.
+150 | | Iodine RDA for adults, mcg per day.
+45 | forty-five | Molybdenum recommended intake for adults, mcg per day.
+200 | | Milligrams of iron that can kill a child.
+1945 | | Year fluoride was first added to US drinking water.
+
+@unit ch12 | Unit 12 - Nutrition Applications
+@deck ch12-dri | Dietary Reference Intakes | Name the term. | kind=term
+Dietary Reference Intakes | dri; dris | Umbrella set of nutrient reference values for healthy people.
+Estimated Average Requirement | ear | Intake that meets the needs of half the healthy people in a group.
+Recommended Dietary Allowance | rda | Intake that meets the needs of 97 to 98 percent of healthy people.
+Adequate Intake | ai | Value set when there is not enough evidence to set an RDA.
+Tolerable Upper Intake Level | ul; upper limit | Highest daily intake unlikely to cause harm.
+Acceptable Macronutrient Distribution Range | amdr | Percent of calories each energy nutrient should supply.
+Food and Nutrition Board | | Group that published the first RDAs in 1941.
+National Academy of Medicine | institute of medicine; iom | New name of the Institute of Medicine, which sets the DRIs.
+World War II | ww2; wwii | Event that prompted the first RDAs for feeding soldiers and civilians.
+Life stage group | life stage | Age and sex category each DRI value is set for.
+
+@deck ch12-labels | Nutrition Facts Labels | Name the term. | kind=term
+Nutrition Labeling and Education Act | nlea | 1990 law that made Nutrition Facts labels required.
+Nutrition Facts label | nutrition facts panel; food label | Panel on packaged foods listing serving size, calories and nutrients.
+Percent Daily Value | %dv; daily value; percent dv | Share of a day's need one serving supplies, based on 2,000 kcal.
+Serving size | | Top line of the label that every other number depends on.
+Added sugars | | Line added to the 2016 label for sugars put in during processing.
+Calories from fat | | Line removed from the 2016 label.
+Potassium | k | Mineral that joined vitamin D, calcium and iron as required on the new label.
+Ingredients list | ingredient list | Contents listed in descending order by weight.
+Nutrient content claim | | Claim such as low fat or high fiber, defined by the FDA.
+Health claim | | Label claim linking a food or nutrient to lower disease risk.
+Qualified health claim | | Disease claim backed by emerging but not conclusive evidence.
+Structure/function claim | structure function claim | Claim about how a nutrient affects the body, not a disease.
+Light | lite | Claim meaning one-third fewer calories or half the fat.
+Good source | | Claim meaning 10 to 19 percent of the Daily Value.
+Organic | usda organic | USDA seal requiring at least 95 percent qualifying ingredients.
+Food allergen | allergen | Ingredient like peanuts or shellfish that labels must name.
+Portion size | portion | Amount a person actually chooses to eat at one time.
+Deck of cards | | Visual for 3 ounces of meat.
+Tennis ball | | Visual for half a cup of pasta or fruit.
+
+@deck ch12-patterns | Healthy Eating Patterns | Name the term. | kind=term
+MyPlate | my plate | 2011 USDA icon: half the plate fruits and vegetables.
+Food Guide Pyramid | food pyramid | 1992 USDA icon replaced by MyPyramid in 2005.
+MyPyramid | my pyramid | 2005 USDA food guide that came before MyPlate.
+Discretionary calories | | Calories left after meeting nutrient needs with nutrient-dense foods.
+SoFAS | solid fats and added sugars | Solid fats and added sugars, the main sources of empty calories.
+Healthy Eating Index | hei | CNPP tool that scores how well a diet follows the guidelines.
+Mediterranean diet | mediterranean | Pattern rich in olive oil, fish, produce and whole grains.
+DASH diet | dash; dietary approaches to stop hypertension | Eating plan developed to lower blood pressure.
+Food insecurity | | Lacking reliable access to enough affordable, nutritious food.
+Socioeconomic model | social ecological model | Model showing how many outside levels shape food choices.
+Pacific Food Guide | | Guide grouping foods that walk the ground, come from the sea, or grow from the ground.
+Energy foods | | Pacific guide group of starchy staples like taro and breadfruit.
+Protective foods | | Pacific guide group of fruits and vegetables.
+Body-building foods | body building foods | Pacific guide group of protein foods like fish and meat.
+
+@deck ch12-guidelines | Dietary Guidelines | Name the term. | kind=term
+Dietary Guidelines for Americans | dietary guidelines; dga | Advice updated every five years by USDA and HHS.
+USDA | united states department of agriculture | Agency that shares the Dietary Guidelines with HHS.
+HHS | health and human services; department of health and human services | Department that shares the Dietary Guidelines with USDA.
+Center for Nutrition Policy and Promotion | cnpp | USDA office behind MyPlate and the Healthy Eating Index.
+Nutrient density | nutrient dense | Lots of nutrients for relatively few calories.
+Sodium | na | Nutrient Americans eat about 3,400 mg of a day.
+Saturated fat | saturated fats | Guidelines limit this fat to under 10 percent of calories.
+
+@deck ch12-numbers | Nutrition Applications Numbers | Pick the number. | kind=term
+2000 | 2,000 | Calorie level the percent Daily Values are based on.
+5 | five | Percent DV that counts as low.
+20 | twenty | Percent DV that counts as high.
+1941 | | Year the first RDAs were published.
+1990 | | Year the Nutrition Labeling and Education Act passed.
+2011 | | Year MyPlate replaced MyPyramid.
+2300 | 2,300 | Daily sodium limit in the guidelines, mg.
+10 | ten | Maximum percent of calories from added sugars.
+140 | | Milligrams of sodium or fewer per serving for a low-sodium claim.
+3 | three | Grams of fat or fewer per serving for a low-fat claim.
+95 | ninety-five | Percent organic ingredients for the USDA Organic seal.
+
+@unit ch13 | Unit 13 - Pregnancy to the Toddler Years
+@deck ch13-stages | Life Stages and Fetal Growth | Name the term. | kind=term
+Pregnancy | gestation | Development of a zygote into an embryo and then a fetus.
+Infancy | | Life stage from birth to the first birthday.
+Toddler years | toddlerhood | Life stage from ages one to three.
+Zygote | | Single cell formed when a sperm fertilizes an egg.
+Embryo | | Stage that implants in the uterine wall before becoming a fetus.
+Fetus | | Name of the developing baby after week eight.
+First trimester | | Weeks one through twelve of pregnancy.
+Third trimester | | Week twenty-eight until birth.
+Low birth weight | | Weight under 5.5 pounds, or 2,500 grams, at birth.
+Placenta | | Organ that supplies nutrients to the fetus and removes wastes.
+Amniotic sac | amniotic fluid | Fluid-filled sac that cushions the fetus.
+Fontanel | fontanels; fontanelle | Soft spot on a baby's skull that allows rapid brain growth.
+Growth chart | growth charts | Tool comparing an infant's length, weight and head size to standards.
+Failure to thrive | ftt; failure-to-thrive | Poor growth in weight or height, usually after six months.
+Ossification | | Bone tissue replacing cartilage, finished at puberty.
+
+@deck ch13-pregnancy | Nutrition in Pregnancy | Name the term. | kind=term
+Folate | folic acid | Vitamin needed at 600 mcg a day in pregnancy to prevent neural tube defects.
+Neural tube | | Structure that becomes the brain and spinal cord, closing in early weeks.
+Spina bifida | | Neural tube defect where the spinal column fails to close.
+Iron | fe | Nutrient almost impossible to get enough of from food in pregnancy.
+Prenatal supplement | prenatal vitamin; prenatal vitamins | Supplement ensuring enough iron and folate during pregnancy.
+Fetal alcohol spectrum disorders | fasd; fetal alcohol syndrome | Learning, heart and facial defects caused by drinking in pregnancy.
+Listeriosis | listeria | Foodborne illness pregnant women are 20 times more likely to get.
+Mercury | methylmercury | Heavy metal in shark, swordfish and king mackerel to avoid in pregnancy.
+Pica | | Eating nonfood items like clay or ice, linked to iron deficiency.
+Gestational hypertension | | High blood pressure in the second half of pregnancy.
+Preeclampsia | pre-eclampsia; toxemia | High blood pressure plus protein in the urine during pregnancy.
+Gestational diabetes | | Abnormal glucose tolerance in about 4 percent of pregnancies.
+Edema | oedema | Swelling from excess fluid, a cause of fast late weight gain.
+Caffeine | | Stimulant limited to about one 8-ounce cup of coffee a day.
+Scuba diving | scuba | Activity to avoid because the fetus could get decompression sickness.
+
+@deck ch13-breast | Breastfeeding | Name the term. | kind=term
+Lactation | | Production and release of breast milk.
+Alveoli | alveolus | Grape-like clusters in the breast where milk is made.
+Areola | | Darker skin around the nipple that guides the baby.
+Prolactin | | Hormone that starts and maintains milk production.
+Oxytocin | | Hormone that triggers milk release when the baby suckles.
+Milk-ejection reflex | let-down; let down reflex; milk ejection reflex | Release of milk from the breast in response to suckling.
+Progesterone | | Hormone whose fall after the placenta leaves triggers milk production.
+Colostrum | | Thick, yellowish first milk rich in antibodies.
+Immunoglobulins | antibodies; immunoglobulin | Antibodies in breast milk that give passive immunity.
+Transitional milk | | Milk that replaces colostrum and lasts about two weeks.
+Mature milk | | Final milk, about 87.5 percent water.
+Foremilk | fore milk | Lower-fat milk at the start of a feeding.
+Hindmilk | hind-milk; hind milk | Higher-fat milk at the end of a feeding.
+Whey | | Easy-to-digest protein that dominates human milk over casein.
+Lactoferrin | | Iron-binding protein in breast milk that starves gut bacteria.
+Baby-Friendly Hospital Initiative | bfhi; baby friendly hospital initiative | 1991 WHO and UNICEF program for breastfeeding-supportive hospitals.
+Lactation consultant | ibclc; international board certified lactation consultant | Professional certified in breastfeeding management.
+La Leche League | | International mother-to-mother breastfeeding support group.
+WIC | women infants and children | USDA program giving breastfeeding support to low-income families.
+HIV | human immunodeficiency virus | Infection that rules out breastfeeding in the developed world.
+Galactosemia | | Inborn inability to process galactose; rules out breast milk.
+
+@deck ch13-infant | Infant Feeding | Name the term. | kind=term
+Exclusive breastfeeding | | Breast milk only, no other food or drink, for six months.
+Complementary foods | complementary food | Solid foods added alongside breast milk after six months.
+Infant formula | formula | Substitute for breast milk, usually based on cow's milk.
+Hydrolysate formula | protein hydrolysate formula; hypoallergenic formula | Formula with protein broken into small peptides for allergic infants.
+Preterm formula | preterm infant formula | 24 kcal per ounce formula for premature babies.
+Ready-to-use formula | ready to use formula; ready-to-feed | Most expensive formula, used when safe water is not available.
+Vitamin D | d; calciferol | Breastfed babies often need drops of this vitamin.
+Vitamin K | k | Vitamin often given by injection at birth for blood clotting.
+Extrusion reflex | tongue thrust | Tongue pushing food out when an infant is not ready for solids.
+Honey | | Food never given before 12 months.
+Cow's milk | cows milk | Drink not given to children under 12 months.
+Rice cereal | rice | No longer a first infant food due to arsenic.
+Poi | | Pounded taro, a traditional Hawaiian first food.
+Palmar grasp | palmer grasp | Picking up food with the whole hand at six to seven months.
+Pincer grasp | | Picking up small food with the fingers, around eight months.
+Peanut allergy | peanut | Allergy reduced by early introduction at 4 to 6 months in a 2015 study.
+Early childhood caries | baby bottle tooth decay | Tooth decay from sweet drinks in a bottle.
+Newborn jaundice | jaundice | Yellowing of the skin from high bilirubin.
+Bilirubin | | Pigment that builds up in the blood in newborn jaundice.
+
+@deck ch13-toddler | Toddler Nutrition | Name the term. | kind=term
+Tablespoon | one tablespoon per year | Serving of fruit or vegetables per year of a toddler's age.
+Division of responsibility | ellyn satter | Satter's idea: parents choose what, when, where; child chooses how much.
+Picky eating | picky eater; picky eaters | Normal drop in appetite as growth slows after infancy.
+Toddler obesity | | Problem made worse by fast food, little produce and inactivity.
+Iron-deficiency anemia | iron deficiency anemia | Shortage of hemoglobin when weaned toddlers eat too little iron.
+Fluoride | fluoride supplement | Supplement prescribed where water lacks it.
+Keiki Can Cook | | Hawai'i cookbook giving young children kitchen tasks.
+
+@deck ch13-numbers | Early Life Numbers | Pick the number. | kind=term
+40 | forty | Weeks in a typical pregnancy.
+340 | | Extra kcal per day in the second trimester.
+450 | | Extra kcal per day in the third trimester.
+71 | | Grams of protein per day in pregnancy.
+600 | | Folate in pregnancy, mcg per day.
+27 | twenty-seven | Iron RDA in pregnancy, mg per day.
+2500 | 2,500 | Grams below which birth weight is low.
+6 | six | Months of exclusive breastfeeding recommended by WHO.
+330 | | Extra kcal per day in the first six months of breastfeeding.
+1991 | | Year the Baby-Friendly Hospital Initiative began.
+24 | twenty-four | Average fluid ounces of milk or formula an infant drinks per day.
+12 | twelve | Months before honey or cow's milk may be given.
+
+@unit ch14 | Unit 14 - Childhood and Adolescence
+@deck ch14-child | Childhood | Name the term. | kind=term
+Deciduous teeth | baby teeth; primary teeth | Teeth children start losing around age six or seven.
+Malocclusion | | Malposition of the teeth that can affect chewing.
+Growing pains | | Night aches as long-bone growth stretches muscles and ligaments.
+Family meals | family meal | Habit linked to children eating more nutritious foods.
+Food secure | food security | Household with consistent access to enough food.
+National School Lunch Program | nslp; school lunch program | Federal program giving low-cost or free lunches to 31 million children.
+School Breakfast Program | | Federal program providing morning meals at school.
+Healthy School Lunch Campaign | | Physicians Committee campaign for low-fat, cholesterol-free school food.
+Food allergy | food allergies; allergy | Immune response to a food protein.
+Histamine | | Defender chemical released in an allergic reaction.
+Anaphylaxis | anaphylactic shock | Life-threatening allergic reaction with throat swelling and shock.
+Epinephrine | adrenaline; epipen | Drug given by pen to treat anaphylaxis.
+Food intolerance | intolerance | Unpleasant reaction to a food without an immune response.
+Lead toxicity | lead poisoning | Poisoning from old paint and pipes that harms the brain.
+Chelation therapy | chelation | Treatment that binds lead so it leaves in urine.
+EDTA | ethylenediaminetetraacetic acid | Drug used to pull lead from the blood at high levels.
+
+@deck ch14-teen | Adolescence | Name the term. | kind=term
+Puberty | | Start of adolescence, from about ages nine to fourteen.
+Primary sex characteristics | | Reproductive organs that develop in puberty.
+Secondary sex characteristics | | Body hair, breasts and a deeper voice.
+Calcium | ca | Mineral needed at 1,300 mg a day by teens to build bone.
+Iron | fe | Mineral teen girls need 15 mg of a day once menstruation starts.
+Childhood obesity | | Problem affecting nearly one in three US children and teens.
+BMI-for-age percentile | bmi percentile; bmi for age; bmi-for-age | Measure used instead of adult BMI categories for children.
+Added sugars | added sugar | Sugars put into foods, supplying about 16 percent of children's calories.
+Let's Move | lets move; let's move! | 2010 campaign by Michelle Obama to fight childhood obesity.
+Aina In Schools | 'aina in schools; āina in schools | Hawai'i program connecting children to local land and food.
+
+@deck ch14-ed | Eating Disorders | Name the term. | kind=term
+Eating disorder | eating disorders | Extreme behaviors around food and exercise; starving or stuffing.
+Anorexia nervosa | anorexia | Disorder of undereating, poor body image and denial of hunger.
+Bulimia nervosa | bulimia | Binge eating followed by vomiting, laxatives or exercise.
+Binge-eating disorder | binge eating disorder; bed | Repeated large binges without purging, in 1 to 5 percent of people.
+Compensatory behavior | compensatory behaviour | Purging or exercise used to make up for a binge.
+Laxatives | laxative | Drugs misused to purge after a binge.
+Body image | | Self-view that is distorted in anorexia.
+
+@deck ch14-numbers | Childhood and Teen Numbers | Pick the number. | kind=term
+1300 | 1,300 | Calcium for ages 9 to 18, mg per day.
+15 | fifteen | Iron for girls 14 to 18, mg per day.
+60 | sixty | Minutes of daily activity recommended for preteens and teens.
+322 | | Average kcal a day children get from added sugars.
+16 | sixteen | Age when girls usually stop growing taller.
+2010 | | Year Let's Move! was launched.
+
+@unit ch15 | Unit 15 - Adulthood
+@deck ch15-young | Young and Middle Adulthood | Name the term. | kind=term
+Young adulthood | | Life stage from ages nineteen to thirty.
+Vital capacity | | Most air the lungs can move, peaking from 20 to 40.
+Middle age | | Life stage the book places from age thirty-one to fifty.
+Perimenopause | | Transition period leading up to menopause.
+Menopause | | End of menstruation as the ovaries stop making estrogen.
+Presbyopia | | Loss of close-up vision that begins around age forty.
+SoFAAS | solid fats alcohol and added sugars | Solid fats, alcohol and added sugars: 35 percent of most people's calories.
+Homocysteine | | Metabolic byproduct that damages arteries; kept low by B6, B12 and folate.
+Preventive nutrition | defensive nutrition | Eating to reduce disease and promote well-being.
+Lycopene | | Tomato and watermelon pigment that may protect against some cancers.
+Carotenoids | carotenoid | Orange pigments that may keep cholesterol from oxidizing.
+Osteoarthritis | | Wear-and-tear joint injury that starts to show in the forties.
+
+@deck ch15-older | Older Adulthood | Name the term. | kind=term
+Senior years | older adulthood; golden years | Life stage from age fifty-one on.
+Dementia | | Umbrella term for loss of normal brain function.
+Alzheimer's disease | alzheimers; alzheimer's; alzheimers disease | Most common form of dementia.
+Vitamin B12 | b12; cobalamin | Vitamin older adults absorb poorly as stomach acid drops.
+Taste threshold | | Amount of a flavor needed to detect it, higher in older adults.
+Dysphagia | | Difficulty swallowing, often after a stroke.
+Aspiration | | Food going into the airway, which can cause pneumonia.
+Anorexia of aging | | Poor food intake and dangerous weight loss in older adults.
+Age-related macular degeneration | macular degeneration; amd | Leading cause of blindness in Americans over sixty.
+Lutein | zeaxanthin; lutein and zeaxanthin | Leafy-green antioxidant pair that protects the eyes.
+Meals on Wheels | | Food-assistance program that delivers meals to older adults.
+Lean body mass | muscle mass | Tissue lost with age that raises the risk of falls.
+
+@deck ch15-numbers | Adulthood Numbers | Pick the number. | kind=term
+3.7 | | Fluid AI for men, liters per day.
+2.7 | | Fluid AI for women, liters per day.
+1200 | 1,200 | Calcium for adults over 50 in the book, mg per day.
+150 | | Minutes of moderate activity per week for middle-aged adults.
+35 | thirty-five | Percent of calories from SoFAAS for most people.
+60 | sixty | Age at which taste buds start to shrink.
+
+@unit ch16 | Unit 16 - Performance Nutrition
+@deck ch16-fitness | Physical Fitness | Name the term. | kind=term
+Cardiorespiratory endurance | cardiorespiratory fitness | Fitness element built by walking, jogging or biking.
+Muscular strength | muscle strength | Fitness element built by resistance training.
+Flexibility | | Range of motion available to the joints.
+Body composition | | Proportion of fat to fat-free mass in the body.
+Overload principle | overload | The body adapting to repeated, harder work.
+Aerobic exercise | aerobic | Continuous exercise over two minutes that raises heart and breathing rates.
+Anaerobic exercise | anaerobic | Short, high-intensity movement needing little oxygen.
+VO2 max | vo2max; maximal oxygen uptake | Most oxygen a person can use per minute.
+Metabolic fitness | | How many calories you need and burn, improved by activity.
+Basal metabolic rate | bmr | Energy to keep the body running at rest, 50 to 70 percent of the total.
+Resting heart rate | | Rate that falls as the heart pumps more blood per beat.
+Hawai'i Ironman | ironman; hawaii ironman | Race of a 2.4-mile swim, 112-mile bike and 26-mile run.
+
+@deck ch16-fuel | Fuel Sources | Name the term. | kind=term
+ATP | adenosine triphosphate | The body's immediate energy molecule.
+Anaerobic metabolism | | ATP made in the cytosol without oxygen, from glucose only.
+Aerobic metabolism | | ATP made in the mitochondria from carbs, fat or protein.
+Creatine phosphate | phosphocreatine | High-energy molecule that refills ATP for about 10 seconds.
+Lactic acid | lactate | Product of anaerobic metabolism along with pyruvate.
+Fatty acids | fatty acid; fat | Main fuel during long, low-intensity exercise.
+Glycogen | | Stored carbohydrate whose depletion causes fatigue.
+Cardio zone | | Heart rate at 70 to 85 percent of maximum.
+Hitting the wall | bonking; bonk | Extreme fatigue when muscle glycogen runs out.
+Carbohydrate loading | carb loading; carbo loading | Eating extra carbs before an endurance event over 90 minutes.
+
+@deck ch16-sports | Sports Nutrition | Name the term. | kind=term
+Weight-bearing exercise | weight bearing exercise | Running-type exercise that burns more calories than swimming.
+RED-S | relative energy deficiency in sport | Health and performance problems from too little energy intake.
+Female athlete triad | | Bone loss, missed periods and disordered eating together.
+Sports anemia | | Temporary drop in red cell percentage as blood volume expands.
+Myoglobin | | Iron-containing protein in muscle needed during exercise.
+Vitamin D | d | Vitamin indoor athletes are at risk of lacking.
+Stress fracture | stress fractures | Bone injury from low calcium and low bone density.
+Free radicals | free radical | Molecules made when muscles use more oxygen, quenched by antioxidants.
+
+@deck ch16-hydration | Hydration and Supplements | Name the term. | kind=term
+Dehydration | | Water loss that drops blood volume and performance.
+Heat cramps | | Involuntary muscle spasms from electrolyte imbalance.
+Heat exhaustion | | Low blood pressure, heavy sweating and fainting from water loss.
+Heat stroke | heatstroke | Body temperature over 105 F with no sweating; an emergency.
+Heat Index | | How hot it feels when humidity is added to air temperature.
+Hyponatremia | hyponatraemia | Low blood sodium from replacing sweat with water alone.
+Sports drink | sports drinks | Sodium-containing drink used in long races to prevent low sodium.
+Dietary supplement | supplement; supplements | Product meant to add to the diet, not replace food.
+Probiotic | probiotics | Supplement of beneficial gut bacteria.
+St. John's Wort | st johns wort; st john's wort | Herb that interacts with antidepressants.
+Good Manufacturing Practices | good manufacturing standards; gmp | FDA standards supplements must meet, lower than for drugs.
+Caveat emptor | buyer beware | Latin for buyer beware.
+Tinnitus | | Ringing in the ears, a sign of vitamin A toxicity.
+
+@deck ch16-numbers | Performance Numbers | Pick the number. | kind=term
+150 | | Minutes of moderate aerobic activity per week for adults.
+75 | seventy-five | Minutes of vigorous aerobic activity per week for adults.
+120 | | Minutes into an endurance event when people often hit the wall.
+90 | ninety | Minutes of exercise below which carb loading gives no benefit.
+18 | eighteen | Times more ATP aerobic metabolism makes per glucose.
+105 | | Body temperature, F, reached in heat stroke.
+0.8 | | Protein for most adults, g per kg.
+60 | sixty | Grams of carbs per hour Tour de France riders eat.
+
+@unit ch17 | Unit 17 - Food Safety
+@deck ch17-illness | Foodborne Illness | Name the term. | kind=term
+Foodborne illness | food poisoning | Sickness from a pathogen or toxin in food or drink.
+Food infection | | Illness from microbes that grow inside the body.
+Food intoxication | | Illness from a toxin or chemical in food.
+Danger zone | | 40 to 140 F, where bacteria grow fast.
+Pathogen | pathogens | Disease-causing microbe such as a bacterium or virus.
+Acidity | ph; acid | Food factor: few microbes grow below pH 4.0.
+Antidiarrheal medication | antidiarrheal; antidiarrheals | Drugs to avoid in foodborne illness because they slow removal.
+Meat and poultry | meat | Most common source of foodborne illness.
+Cadmium | | Metal contaminant that can damage the kidneys.
+
+@deck ch17-pathogens | Pathogens and Contaminants | Name the term. | kind=term
+Salmonella | salmonellosis | Bacterium from animal foods causing fever and cramps in 12 to 72 hours.
+Listeria monocytogenes | listeria | Bacterium in soft cheese and deli meats that threatens pregnancy.
+Escherichia coli | e. coli; e coli | Bacterium that can cause hemolytic uremic syndrome and kidney failure.
+Hemolytic uremic syndrome | hus | Severe E. coli complication.
+Clostridium botulinum | botulism; c. botulinum | Bacterium in bad canned food that paralyzes breathing.
+Campylobacter jejuni | campylobacter; campylobacteriosis | Most common bacterial cause of diarrhea worldwide; undercooked chicken.
+Shigella | shigellosis | Bacterium spread by an infected handler; blood or mucus in stool.
+Staphylococcus aureus | staph; staphylococcus | Bacterium from unwashed hands; symptoms in 30 minutes to 8 hours.
+Vibrio vulnificus | vibrio | Raw-oyster bacterium related to cholera.
+Hepatitis A | hep a | Virus from polluted shellfish; jaundice about a month later.
+Norovirus | norwalk virus; norwalk-like virus; calicivirus | Most common virus from foods handled by a sick person.
+Anisakis | | Worm from raw fish that invades the stomach.
+Cryptosporidium | cryptosporidiosis | Parasite in drinking water that resists chlorine.
+Giardia lamblia | giardia; giardiasis | Water parasite causing cramps and diarrhea in 1 to 3 days.
+Toxoplasma gondii | toxoplasma; toxoplasmosis | Parasite carried by 60 million Americans; spread by cat feces.
+Mold | molds | Multicellular fungi that grow on damp food.
+Mycotoxins | mycotoxin | Poisons made by some molds and mushrooms.
+Aflatoxins | aflatoxin; aflatoxicosis | Aspergillus toxins in peanuts and corn that cause liver cancer.
+Toadstools | toadstool; poisonous mushrooms | Toxic mushrooms not made safe by cooking.
+Pesticides | pesticide | Crop chemicals whose residues are highest on peaches and apples.
+Dioxins | dioxin | Industrial pollutants from paper bleaching that cause cancer.
+Minamata disease | minamata | 1956 Japanese mercury poisoning disaster.
+Ataxia | | Lack of muscle coordination.
+PCBs | polychlorinated biphenyls; pcb | Chemicals banned in 1979 that build up in predatory fish.
+
+@deck ch17-public | Protecting Public Health | Name the term. | kind=term
+Pure Food and Drugs Act | pure food and drug act | 1906 law that led to the FDA.
+FDA | food and drug administration | Agency over food ingredients, labels, supplements and recalls.
+Federal Food, Drug, and Cosmetic Act | food drug and cosmetic act; fdca | 1938 law giving the FDA authority over food ingredients.
+Recall | recalls | Removing contaminated food from the market, almost always voluntary.
+Food Safety Modernization Act | fsma | 2011 law giving the FDA more authority.
+Food Safety and Inspection Service | fsis | USDA division that enforces meat and poultry safety laws.
+CDC | centers for disease control and prevention; centers for disease control | Agency that tracks outbreaks.
+EPA | environmental protection agency | Agency founded 1970 that approves pesticides and sets residue limits.
+Food Quality Protection Act | fqpa | 1996 law requiring pesticide levels safe for children.
+HACCP | hazard analysis critical control points; hazard analysis and critical control points | Industry program that finds where contamination could occur.
+Critical control point | ccp | Step where a hazard can be prevented or removed.
+Critical limit | | Maximum or minimum value a hazard must be held to.
+
+@deck ch17-processing | Preservation and Processing | Name the term. | kind=term
+Food system | | Network from farms through processing, retail and marketing.
+Food preservation | preservation | Treating food to prevent or slow spoilage.
+Food processing | processing | Turning raw ingredients into packaged food.
+Food irradiation | irradiation | Ionizing radiation that kills microbes without making food radioactive.
+Radura | radura symbol | International symbol on irradiated food.
+Gamma rays | gamma radiation | Radiation from cobalt 60 or cesium 137.
+Electron beam | e-beam | Stream of high-energy electrons from an accelerator.
+Food additives | food additive; additives | Substances added during processing; over 300 in use.
+Food Additives Amendment | | 1958 law requiring makers to prove an additive safe.
+Delaney Clause | delaney | Rule banning additives that cause cancer.
+GRAS | generally recognized as safe | FDA status of most additives.
+Sulfites | sulfite | Additive that keeps dried fruit from discoloring.
+MSG | monosodium glutamate | Flavor enhancer that may cause headaches.
+Pectin | | Gives jams a gel-like texture.
+Xanthan gum | | Thickens and stabilizes dressings.
+Soy lecithin | lecithin | Emulsifier in chocolate and margarine.
+Shelf stable | shelf-stable | Lasting a long time on store shelves.
+Meals Ready-to-Eat | mre; mres; meals ready to eat | Military pouch meals.
+Genetically modified foods | gmo; gm foods; gmos; genetically modified | Plants or animals with altered DNA.
+Allergenicity | | Tendency to provoke allergic reactions, a GM food concern.
+
+@deck ch17-home | Safe Food at Home | Name the term. | kind=term
+Clean | | Step: wash hands, surfaces and produce.
+Separate | | Step: keep raw meat apart, with its own cutting board.
+Cook | | Step: heat food to safe temperatures.
+Chill | | Step: refrigerate leftovers within two hours.
+Cross-contamination | cross contamination | Spreading microbes from raw food to other food.
+Food thermometer | thermometer | Only reliable way to know food is cooked.
+Bulging can | dented can; bulging cans | Can at risk of Clostridium botulinum.
+Bleach solution | bleach | 1 teaspoon per quart of water to sanitize cutting boards.
+
+@deck ch17-numbers | Food Safety Numbers | Pick the number. | kind=term
+40 | forty | Refrigerator temperature or colder, F.
+140 | | Top of the danger zone, F.
+0 | zero | Freezer temperature, F.
+2 | two | Hours perishable food can sit out.
+20 | twenty | Seconds to wash hands.
+145 | | Safe internal temperature for seafood, F.
+165 | | Safe internal temperature for ground poultry, F.
+160 | | Safe internal temperature for ground beef and pork, F.
+1906 | | Year of the Pure Food and Drugs Act.
+6 | six; one in six; one out of six | One in how many Americans gets foodborne illness a year.
+
+@unit ch18 | Unit 18 - Nutritional Issues
+@deck ch18-diets | Comparing Diets | Name the term. | kind=term
+Wellness | | Optimal well-being across physical, mental, social and other dimensions.
+Functional foods | functional food | Foods that may reduce disease risk or promote optimal health.
+Conventional foods | | Unmodified whole foods, the simplest functional foods.
+Modified foods | | Fortified or enriched foods like calcium-fortified orange juice.
+Medical foods | medical food | Formulas given under a doctor's guidance, sometimes by tube.
+Special dietary use foods | | Retail foods for special needs, like gluten-free or lactose-free products.
+Gluten-free diet | gluten free diet; gluten-free | Diet avoiding wheat, barley and rye protein.
+Low-carb diet | low carb diet; atkins | Diet like Atkins that limits grains, fruit and starchy vegetables.
+Paleo diet | paleo; paleolithic diet | Stone Age-style diet with grass-fed meat and no dairy.
+Ketogenic diet | keto; keto diet | Low-carb, high-fat diet that allows unsweetened dairy.
+Macrobiotic diet | macrobiotic | Zen-based diet balancing yin and yang foods, half whole grains.
+Raw food diet | raw foodism; raw food | Eating only uncooked, unprocessed plant foods.
+Lacto vegetarian | lacto-vegetarian | Vegetarian who eats dairy but not eggs.
+Lacto-ovo vegetarian | lacto ovo vegetarian | Vegetarian who eats dairy and eggs.
+Vegan | vegans | Strictest vegetarian; no dairy, eggs or other animal products.
+Olive oil | extra-virgin olive oil | Fat linked to 41 percent less stroke risk in a French study.
+
+@deck ch18-calories | Calories In and Out | Name the term. | kind=term
+Weight cycling | yo-yo dieting; yo yo dieting | Repeatedly losing and regaining weight.
+Restriction-binge cycle | restrict binge cycle; binge-restrict cycle | Cutting out foods, losing control, then restricting again.
+Biomarkers | biomarker | Blood pressure, glucose and cholesterol: health signs not tied to weight.
+Health at Every Size | haes | Approach that improves health without focusing on weight loss.
+Weight inclusivity | | HAES principle of respecting all body shapes and sizes.
+Lokahi | lōkahi | Hawaiian word for unity and harmony of body, mind and spirit.
+Intuitive eating | | Non-diet approach following hunger and fullness cues.
+Diet mentality | diet culture | What the first intuitive eating principle says to reject.
+
+@deck ch18-disease | Nutrition and Disease | Name the term. | kind=term
+GERD | gastroesophageal reflux disease | Acid reflux more than twice a week.
+Heartburn | | Most common GERD symptom.
+Regurgitation | | Stomach contents flowing back into the mouth.
+Irritable bowel syndrome | ibs | Colon spasms causing pain and bloating with no permanent damage.
+Celiac disease | coeliac disease; celiac | Autoimmune damage to intestinal villi from gluten.
+Gluten | | Wheat, barley and rye protein that forms when dough is kneaded.
+Gliadin | glutenin | One of the two protein parts of gluten.
+Biopsy | | Tissue sample used to confirm celiac disease.
+IgE antibodies | ige | Antibodies produced in a true food allergy.
+Double-blind placebo-controlled food challenge | dbpcfc; double blind placebo controlled food challenge | Most valuable test for a food allergy.
+Fermentable sugars | fermentable sugar | Sugars mouth bacteria turn into enamel-eroding acid.
+Gingivitis | | Inflamed, bleeding gums.
+Saliva | | Natural mouthwash that neutralizes acid.
+Diverticulosis | | Outpouches in the colon wall.
+Diverticulitis | | Inflamed outpouches of the colon.
+Short-chain fatty acids | short chain fatty acids; scfa | Fiber breakdown products that nourish colon cells.
+Osteopenia | | Lower-than-normal bone mineral density.
+Peak bone mass | | Most bone tissue a person ever has, reached by about age thirty.
+DEXA | dxa; dexa scan | Scan used to measure bone mineral density.
+Kyphosis | dowager's hump; dowagers hump | Forward curve of the upper spine.
+
+@deck ch18-threats | Chronic Disease | Name the term. | kind=term
+Chronic disease | chronic diseases | Ongoing illness, the leading cause of death worldwide.
+Risk factor | risk factors | Variable linked to a higher chance of disease.
+Atherosclerosis | | Hardening of arteries as plaques build up.
+Plaque | plaques | Deposit of fat, cholesterol and calcium in an artery wall.
+Aneurysm | | Ballooning of a weakened artery wall.
+Thrombus | | Stationary blood clot.
+Embolus | | Moving blood clot.
+Embolism | | Blocked flow when a moving clot lodges in a small artery.
+Hypertension | high blood pressure | The silent killer, affecting one in three US adults.
+Systolic pressure | systolic | Top blood pressure number, when the heart contracts.
+Diastolic pressure | diastolic | Bottom blood pressure number, when the heart rests.
+Prehypertension | | Blood pressure between 120/80 and 139/89.
+Cancer | | Over 100 diseases of uncontrolled abnormal cell growth.
+Carcinogen | carcinogens | Agent that can cause cancer.
+Tumor | tumour | Mass of cancer cells.
+Metastasis | | Cancer spreading through the body.
+Cruciferous vegetables | cruciferous | Broccoli and cauliflower family that may reduce cancer risk.
+Type 1 diabetes | type i diabetes | Autoimmune loss of insulin-secreting cells.
+Type 2 diabetes | type ii diabetes | Insulin resistance; 90 to 95 percent of cases.
+Ketoacidosis | diabetic ketoacidosis; dka | Dangerous ketone buildup in untreated Type 1 diabetes.
+Prediabetes | | Moderately high glucose below the diabetes cutoff.
+Hypoglycemia | low blood sugar | Low blood glucose, treated with 10 to 20 g of fast carbs.
+Hyperglycemia | high blood sugar | High blood glucose; thirst and frequent urination.
+Glucagon | | Injected hormone that frees glucose from liver glycogen.
+Reactive hypoglycemia | | Blood sugar drop after sugary food in non-diabetics.
+Peripheral neuropathy | neuropathy | Weakness and lost feeling in the legs from diabetes.
+Metabolic syndrome | | Abdominal obesity plus two other diabetes and heart risks.
+Diabetes Prevention Trial | diabetes prevention program | Study where lifestyle change cut diabetes risk 58 percent.
+
+@deck ch18-malnutrition | Malnutrition and Food Insecurity | Name the term. | kind=term
+Malnutrition | | Improper nutrition from too much or too little.
+Undernutrition | | Too few nutrients and too little energy.
+Overnutrition | | Too much nutrient and energy intake.
+Wasting diseases | wasting disease | Illnesses like cancer and tuberculosis that cause underweight.
+Orthorexia nervosa | orthorexia | Fixation on eating only pure, healthy food; coined in 1997.
+Hunger | | The body's call for food, or weakness from long lack of it.
+Very low food security | | Someone in the home went hungry for lack of money.
+Federal poverty level | fpl | Income cutoff used to decide eligibility for food aid.
+Healthy, Hunger-Free Kids Act | healthy hunger-free kids act; healthy hunger free kids act | 2010 law funding child nutrition programs.
+SNAP | supplemental nutrition assistance program; food stamps | Program formerly called food stamps.
+Electronic Benefit Transfer | ebt | Debit-style card used for SNAP.
+Registered dietitian | rd; rdn; registered dietitian nutritionist | Credentialed nutrition professional who passes a national exam.
+Nutritionist | | Nutrition worker who may not be registered.
+Commission on Dietetic Registration | cdr | Body that credentials registered dietitians.
+
+@deck ch18-numbers | Nutritional Issues Numbers | Pick the number. | kind=term
+95 | ninety-five | Percent of dieters who regain the weight within three years.
+1 | one | Percent of people with celiac disease.
+8 | eight | Foods causing 90 percent of food allergies.
+120 | | Ideal systolic blood pressure or below.
+80 | eighty | Ideal diastolic blood pressure or below.
+1500 | 1,500 | Sodium limit for high-risk groups, mg per day.
+58 | fifty-eight | Percent drop in diabetes risk with lifestyle change.
+1997 | | Year the term orthorexia nervosa was coined.
+2010 | | Year of the Healthy, Hunger-Free Kids Act.
+7 | seven | Percent of calories DASH allows from saturated fat.
