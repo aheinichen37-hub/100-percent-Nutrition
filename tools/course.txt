@@ -4,7 +4,7 @@ short: 101% Nutrition
 slug: nutr101
 textbook: Human Nutrition: 2020 Edition (University of Hawai'i at Mānoa)
 description: A trivia-style study game for Human Nutrition.
-version: 1.0.0
+version: 1.1.0
 figure_label: Figure
 bone_groups: no
 
